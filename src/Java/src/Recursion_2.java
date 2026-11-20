@@ -4,4 +4,11 @@
  */
 public class Recursion_2
 {
+	/**
+	 * @param args an array of command-line arguments passed to the program
+	 */
+	public void main(String[] args)
+	{
+
+	}
 }
