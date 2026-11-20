@@ -6,6 +6,10 @@ public class HelperMethods
 {
 	private int count = 0;
 
+	public void resetCallCount()
+	{
+		this.count = 0;
+	}
 	public void printMethod(String methodName)
 	{
 		if(count > 0)
