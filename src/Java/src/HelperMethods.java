@@ -4,13 +4,13 @@
  */
 public class HelperMethods
 {
-	private int count = 0;
+	private static int count = 0;
 
-	public void resetCallCount()
+	public static void resetCallCount()
 	{
-		this.count = 0;
+		count = 0;
 	}
-	public void printMethod(String methodName)
+	public static void printMethod(String methodName)
 	{
 		if(count > 0)
 		{
