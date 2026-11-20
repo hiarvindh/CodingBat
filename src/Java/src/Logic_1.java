@@ -9,6 +9,6 @@ public class Logic_1 extends HelperMethods
 	 */
 	public void main(String[] args)
 	{
-
+		resetCallCount();
 	}
 }

@@ -9,6 +9,6 @@ public class String_2 extends HelperMethods
 	 */
 	public void main(String[] args)
 	{
-
+		resetCallCount();
 	}
 }
