@@ -4,4 +4,11 @@
  */
 public class Main
 {
+	/**
+	 * @param args an array of command-line arguments passed to the program
+	 */
+	public static void main(String[] args)
+	{
+		
+	}
 }
