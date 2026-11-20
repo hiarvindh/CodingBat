@@ -13,7 +13,7 @@ public class HelperMethods
 			System.out.println();
 			System.out.println();
 		}
-		System.out.println("Method Name: " + methodName + "\n");
+		System.out.println("Method Name: " + methodName + "()\n");
 		count++;
 	}
 }
