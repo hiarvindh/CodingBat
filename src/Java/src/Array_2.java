@@ -2,7 +2,7 @@
  * @author arvindhvelrajan
  * @code This class contains all the method implementations for Array-2 will exist.
  */
-public class Array_2
+public class Array_2 extends HelperMethods
 {
 	/**
 	 * @param args an array of command-line arguments passed to the program

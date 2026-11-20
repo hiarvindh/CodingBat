@@ -2,7 +2,7 @@
  * @author arvindhvelrajan
  * @code This class contains all the method implementations for String-3 will exist.
  */
-public class String_3
+public class String_3 extends HelperMethods
 {
 	/**
 	 * @param args an array of command-line arguments passed to the program
