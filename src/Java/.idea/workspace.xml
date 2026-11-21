@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98e79ca1-ae10-43ce-8b96-1c1f42c717bc" name="Changes" comment="" />
+    <list default="true" id="98e79ca1-ae10-43ce-8b96-1c1f42c717bc" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/String_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/String_1.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,61 +37,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000058282785178" />
-      <entry key="S5" value="1.0081161124845308" />
-      <entry key="S10" value="1.1045876280226432" />
-      <entry key="S30" value="2.4620386449028056" />
-      <entry key="S60" value="5.517733575753096" />
-      <entry key="M2" value="11.281442489395058" />
-      <entry key="M5" value="25.13859884331467" />
-      <entry key="M10" value="53.03389166640551" />
-      <entry key="M15" value="83.66683515043307" />
-      <entry key="M30" value="152.63166419363682" />
-      <entry key="H1" value="218.0485375166695" />
-      <entry key="H2" value="264.2110740059691" />
-      <entry key="H4" value="291.81050246021283" />
-      <entry key="D1" value="317.53140909133873" />
-      <entry key="W1" value="322.2118579647031" />
+      <entry key="MS100" value="1.0201930575620006" />
+      <entry key="MS500" value="1.5148249321290237" />
+      <entry key="S2" value="2.8885964107078" />
+      <entry key="S5" value="3.9276421956747583" />
+      <entry key="S10" value="4.833040453297748" />
+      <entry key="S30" value="8.350692760350597" />
+      <entry key="S60" value="13.837213536450701" />
+      <entry key="M2" value="25.418675753026566" />
+      <entry key="M5" value="57.60004022973379" />
+      <entry key="M10" value="101.310815301267" />
+      <entry key="M15" value="138.98544775077488" />
+      <entry key="M30" value="225.79048152276508" />
+      <entry key="H1" value="318.0501877741963" />
+      <entry key="H2" value="389.305376083357" />
+      <entry key="H4" value="434.2296391357311" />
+      <entry key="D1" value="477.59740486300706" />
+      <entry key="W1" value="485.6409965555153" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S2" value="6.46189198317231E-91" />
+      <entry key="S5" value="8.397381377070577E-37" />
+      <entry key="S10" value="9.163722702630516E-19" />
+      <entry key="S30" value="9.71309293428658E-7" />
+      <entry key="S60" value="9.862689477303096E-4" />
+      <entry key="M2" value="0.032241386074823145" />
+      <entry key="M5" value="0.30952494991217855" />
+      <entry key="M10" value="0.7434942193167972" />
+      <entry key="M15" value="1.0197911789548912" />
+      <entry key="M30" value="1.4179988578556262" />
+      <entry key="H1" value="1.6810068577808" />
+      <entry key="H2" value="1.832750121117523" />
+      <entry key="H4" value="1.914332914155525" />
+      <entry key="D1" value="1.9854292307540504" />
+      <entry key="W1" value="1.9979111634381836" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7169776240079138" />
-      <entry key="MS500" value="0.9356234978314001" />
-      <entry key="S2" value="0.9835069716080818" />
-      <entry key="S5" value="1.000934535402379" />
-      <entry key="S10" value="1.0972220600726919" />
-      <entry key="S30" value="2.436546261070619" />
-      <entry key="S60" value="5.478349369342682" />
-      <entry key="M2" value="11.235847238330694" />
-      <entry key="M5" value="25.096199552275127" />
-      <entry key="M10" value="52.990444065564745" />
-      <entry key="M15" value="83.62194495348893" />
-      <entry key="M30" value="152.5913804978588" />
-      <entry key="H1" value="218.01994571148063" />
-      <entry key="H2" value="264.19379710488" />
-      <entry key="H4" value="291.8009728624943" />
-      <entry key="D1" value="317.52968240474144" />
-      <entry key="W1" value="322.2116076967535" />
+      <entry key="MS100" value="0.06440204034623671" />
+      <entry key="MS500" value="0.8378839816725896" />
+      <entry key="S2" value="2.484690637888086" />
+      <entry key="S5" value="3.696048568784277" />
+      <entry key="S10" value="4.688256558925387" />
+      <entry key="S30" value="8.264914844198373" />
+      <entry key="S60" value="13.764123563107386" />
+      <entry key="M2" value="25.380034109569383" />
+      <entry key="M5" value="57.84193738083308" />
+      <entry key="M10" value="101.991589042012" />
+      <entry key="M15" value="139.94567957462112" />
+      <entry key="M30" value="227.1573852930168" />
+      <entry key="H1" value="319.6940690235052" />
+      <entry key="H2" value="391.1150553428417" />
+      <entry key="H4" value="436.1310106116566" />
+      <entry key="D1" value="479.58044398205357" />
+      <entry key="W1" value="487.63856017794393" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,26 +106,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Java&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "Java",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
