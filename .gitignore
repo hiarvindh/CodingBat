@@ -16,3 +16,4 @@ src/Java/.idea/misc.xml
 *.xml
 src/Java/.idea/workspace.xml
 *.xml
+/src/Java/.idea
