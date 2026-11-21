@@ -6,7 +6,7 @@ public class String_1 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nWarmup-2 Methods\n");
+		System.out.println("\n\nString-1 Methods\n");
 		System.out.println("----------------\n");
 	}
 
