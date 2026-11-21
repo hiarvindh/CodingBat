@@ -38,21 +38,21 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000058282785178" />
-      <entry key="S5" value="1.0081161124845308" />
-      <entry key="S10" value="1.1045876280226432" />
-      <entry key="S30" value="2.4620386449028056" />
-      <entry key="S60" value="5.517733575753096" />
-      <entry key="M2" value="11.281442489395058" />
-      <entry key="M5" value="25.13859884331467" />
-      <entry key="M10" value="53.03389166640551" />
-      <entry key="M15" value="83.66683515043307" />
-      <entry key="M30" value="152.63166419363682" />
-      <entry key="H1" value="218.0485375166695" />
-      <entry key="H2" value="264.2110740059691" />
-      <entry key="H4" value="291.81050246021283" />
-      <entry key="D1" value="317.53140909133873" />
-      <entry key="W1" value="322.2118579647031" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000073" />
+      <entry key="S10" value="1.0000001604414959" />
+      <entry key="S30" value="1.0171919402835785" />
+      <entry key="S60" value="1.456678603224744" />
+      <entry key="M2" value="4.25962751306927" />
+      <entry key="M5" value="16.585593502700828" />
+      <entry key="M10" value="42.63084591087286" />
+      <entry key="M15" value="72.03767390743492" />
+      <entry key="M30" value="141.96925143477188" />
+      <entry key="H1" value="211.64691029533935" />
+      <entry key="H2" value="262.232473235717" />
+      <entry key="H4" value="292.93631106923226" />
+      <entry key="D1" value="321.82563861694143" />
+      <entry key="W1" value="327.1094679704574" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -74,23 +74,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7169776240079138" />
-      <entry key="MS500" value="0.9356234978314001" />
-      <entry key="S2" value="0.9835069716080818" />
-      <entry key="S5" value="1.000934535402379" />
-      <entry key="S10" value="1.0972220600726919" />
-      <entry key="S30" value="2.436546261070619" />
-      <entry key="S60" value="5.478349369342682" />
-      <entry key="M2" value="11.235847238330694" />
-      <entry key="M5" value="25.096199552275127" />
-      <entry key="M10" value="52.990444065564745" />
-      <entry key="M15" value="83.62194495348893" />
-      <entry key="M30" value="152.5913804978588" />
-      <entry key="H1" value="218.01994571148063" />
-      <entry key="H2" value="264.19379710488" />
-      <entry key="H4" value="291.8009728624943" />
-      <entry key="D1" value="317.52968240474144" />
-      <entry key="W1" value="322.2116076967535" />
+      <entry key="MS100" value="0.004304316858893009" />
+      <entry key="MS500" value="0.33634180213045656" />
+      <entry key="S2" value="0.7615443698516307" />
+      <entry key="S5" value="0.896763833180046" />
+      <entry key="S10" value="0.9469763038406097" />
+      <entry key="S30" value="0.9988855484148296" />
+      <entry key="S60" value="1.4436102468478245" />
+      <entry key="M2" value="4.240682314454856" />
+      <entry key="M5" value="16.556428841827017" />
+      <entry key="M10" value="42.595041390274275" />
+      <entry key="M15" value="71.99833967899644" />
+      <entry key="M30" value="141.9313875701021" />
+      <entry key="H1" value="211.61894761492408" />
+      <entry key="H2" value="262.215217316058" />
+      <entry key="H4" value="292.9266896982147" />
+      <entry key="D1" value="321.8238792992642" />
+      <entry key="W1" value="327.10921257003764" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,7 +112,11 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+<<<<<<< Updated upstream
     "git-widget-placeholder": "#27 on Java",
+=======
+    "git-widget-placeholder": "#28 on Java",
+>>>>>>> Stashed changes
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
