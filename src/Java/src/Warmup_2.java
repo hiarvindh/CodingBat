@@ -7,6 +7,7 @@ public class Warmup_2 extends HelperMethods
 	public void welcome()
 	{
 		System.out.println("\n\nWarmup-2 Methods\n");
+		System.out.println("----------------\n");
 	}
 
 	/**
