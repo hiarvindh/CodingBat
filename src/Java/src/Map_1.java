@@ -1,3 +1,7 @@
+
+import java.util.Map;
+import java.util.HashMap;
+
 /**
  * @author arvindhvelrajan
  * @code This class contains all the method implementations for Map-1 will exist.
