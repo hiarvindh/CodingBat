@@ -9,4 +9,4 @@ map.put(key, value) -- stores a new key/value pair in the map. Overwrites any ex
 
 map.containsKey(key) -- returns true if the key is in the map, false otherwise.
 
-map.remove(key) -- removes the key/value pair for this key if present. Does nothing if the key is not present. 
+map.remove(key) -- removes the key/value pair for this key if present. Does nothing if the key is not present.
