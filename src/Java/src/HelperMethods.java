@@ -1,5 +1,7 @@
 
 import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
 
 /**
  * @author arvindhvelrajan
@@ -37,5 +39,16 @@ public class HelperMethods
 			sb.append("\"").append(list.get(i)).append("\"");
 		}
 		return sb.append("]").toString();
+	}
+
+	public static String quoteMap(Map<String, String> map) {
+		StringBuilder sb = new StringBuilder("{");
+		boolean first = true;
+		for (Map.Entry<String, String> e : new TreeMap<>(map).entrySet()) {
+			if (!first) sb.append(", ");
+			first = false;
+			sb.append("\"").append(e.getKey()).append("\": \"").append(e.getValue()).append("\"");
+		}
+		return sb.append("}").toString();
 	}
 }
