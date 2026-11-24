@@ -1,3 +1,5 @@
+import java.util.Map;
+
 /**
  * @author arvindhvelrajan
  * @code This class contains all the method implementations for Map-2 will exist.
