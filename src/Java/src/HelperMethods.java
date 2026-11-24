@@ -41,13 +41,20 @@ public class HelperMethods
 		return sb.append("]").toString();
 	}
 
-	public static String quoteMap(Map<String, ?> map) {
+	public static String quoteMap(Map<String, ?> map)
+	{
 		StringBuilder sb = new StringBuilder("{");
 		boolean first = true;
-		for (Map.Entry<String, ?> e : new TreeMap<>(map).entrySet()) {
-			if (!first) sb.append(", ");
+		for(Map.Entry<String, ?> e : new TreeMap<>(map).entrySet())
+		{
+			if(!first)
+			{
+				sb.append(", ");
+			}
 			first = false;
-			sb.append("\"").append(e.getKey()).append("\": \"").append(e.getValue()).append("\"");
+			Object v = e.getValue();
+			sb.append("\"").append(e.getKey()).append("\": ");
+			sb.append(v instanceof String ? "\"" + v + "\"" : v.toString());
 		}
 		return sb.append("}").toString();
 	}
