@@ -45,7 +45,7 @@ public class HelperMethods
 	{
 		StringBuilder sb = new StringBuilder("{");
 		boolean first = true;
-		for(Map.Entry<String, ?> e : new TreeMap<>(map).entrySet())
+		for(Map.Entry<String, ?> e : map.entrySet())
 		{
 			if(!first)
 			{
