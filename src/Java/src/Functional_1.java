@@ -16,6 +16,6 @@ public class Functional_1 extends HelperMethods
 	public void main(String[] args)
 	{
 		resetCallCount();
-		welcome()
+		welcome();
 	}
 }
