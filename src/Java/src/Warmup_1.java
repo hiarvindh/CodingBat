@@ -423,7 +423,7 @@ public class Warmup_1 extends HelperMethods
 		System.out.println("diff21(0) -> " + diff21(0));
 		System.out.println("diff21(1) -> " + diff21(1));
 		System.out.println("diff21(2) -> " + diff21(2));
-		System.out.println("diff21(-1) -> " + diff21(-2));
+		System.out.println("diff21(-1) -> " + diff21(-1));
 		System.out.println("diff21(-2) -> " + diff21(-2));
 		System.out.println("diff21(50) -> " + diff21(50));
 		printMethod("parrotTrouble");
