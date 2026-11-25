@@ -60,7 +60,12 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public int diff21(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int diff = 21 - n;
+		if(diff < 0)
+		{
+			diff *= -2;
+		}
+		return diff;
 	}
 
 	/**
