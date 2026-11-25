@@ -19,7 +19,7 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public boolean sleepIn(boolean weekday, boolean vacation)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return vacation || !weekday;
 	}
 
 	/**
