@@ -9,7 +9,7 @@ public class Main
 	 */
 	private static void welcome()
 	{
-		System.out.println("Welcome to CodingBat.com Java Implementations!\n");
+		System.out.println("\nWelcome to CodingBat.com Java Implementations!\n");
 	}
 
 	/**
