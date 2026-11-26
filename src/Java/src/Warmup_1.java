@@ -270,7 +270,7 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public boolean in1020(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return (a >= 10 && a <= 20) || (b >= 10 && b <= 20);
 	}
 
 	/**
