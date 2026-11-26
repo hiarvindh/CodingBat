@@ -372,7 +372,20 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public int close10(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int fixA = Math.abs(a - 10);
+		int fixB = Math.abs(b - 10);
+		if(fixA == fixB)
+		{
+			return 0;
+		}
+		else if(fixA < fixB)
+		{
+			return a;
+		}
+		else
+		{
+			return b;
+		}
 	}
 
 	/**
