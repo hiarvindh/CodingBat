@@ -358,7 +358,9 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public int intMax(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int max = Math.max(a, b);
+		max = Math.max(max, c);
+		return max;
 	}
 
 	/**
