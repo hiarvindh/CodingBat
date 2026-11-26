@@ -337,7 +337,16 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public String startOz(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		StringBuilder buff = new StringBuilder();
+		if(str.startsWith("o"))
+		{
+			buff.append("o");
+		}
+		if(str.startsWith("z", 1))
+		{
+			buff.append("z");
+		}
+		return buff.toString();
 	}
 
 	/**
