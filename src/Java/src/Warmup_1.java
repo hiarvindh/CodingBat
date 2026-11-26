@@ -198,7 +198,14 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public String backAround(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 1)
+		{
+			return str + str + str;
+		}
+		else
+		{
+			return str.substring(str.length() - 1) + str + str.substring(str.length() - 1);
+		}
 	}
 
 	/**
