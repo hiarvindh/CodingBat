@@ -182,7 +182,11 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public String front3(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() > 3)
+		{
+			str = str.substring(0, 3);
+		}
+		return str + str + str;
 	}
 
 	/**
