@@ -65,4 +65,8 @@ public class HelperMethods
 	{
 		return a >= 13 && a <= 19;
 	}
+	public boolean inRange(int a, int b, int c)
+	{
+		return b <= a && a <= c;
+	}
 }
