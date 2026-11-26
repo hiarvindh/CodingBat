@@ -294,7 +294,7 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public boolean loneTeen(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return isTeen(a) ^ isTeen(b);
 	}
 
 	/**
