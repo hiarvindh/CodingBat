@@ -57,4 +57,12 @@ public class HelperMethods
 		}
 		return sb.append("}").toString();
 	}
+
+	/**
+	 * Warmup_1.java Helper Methods
+	 */
+	private boolean isTeen(int a)
+	{
+		return a >= 13 && a <= 19;
+	}
 }
