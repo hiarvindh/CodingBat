@@ -61,7 +61,7 @@ public class HelperMethods
 	/**
 	 * Warmup_1.java Helper Methods
 	 */
-	private boolean isTeen(int a)
+	public boolean isTeen(int a)
 	{
 		return a >= 13 && a <= 19;
 	}
