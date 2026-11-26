@@ -113,7 +113,14 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public boolean posNeg(int a, int b, boolean negative)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(negative)
+		{
+			return (a < 0) && (b < 0);
+		}
+		else
+		{
+			return (a < 0) ^ (b < 0);
+		}
 	}
 
 	/**
