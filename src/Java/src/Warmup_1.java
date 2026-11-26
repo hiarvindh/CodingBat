@@ -409,7 +409,15 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public int max1020(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(!inRange(a, 10, 20))
+		{
+			a = 0;
+		}
+		if(!inRange(b, 10, 20))
+		{
+			b = 0;
+		}
+		return Math.max(a, b);
 	}
 
 	/**
