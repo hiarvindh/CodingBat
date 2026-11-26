@@ -132,7 +132,14 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public String notString(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.startsWith("not"))
+		{
+			return str;
+		}
+		else
+		{
+			return "not " + str;
+		}
 	}
 
 	/**
