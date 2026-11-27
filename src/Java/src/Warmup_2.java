@@ -123,7 +123,14 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String stringSplosion(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return "";
+		}
+		else
+		{
+			return stringSplosion(str.substring(0, str.length() - 1)) + str;
+		}
 	}
 
 	/**
