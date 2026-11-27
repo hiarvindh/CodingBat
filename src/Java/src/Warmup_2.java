@@ -19,7 +19,14 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String stringTimes(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n == 0)
+		{
+			return "";
+		}
+		else
+		{
+			return str + stringTimes(str, n - 1);
+		}
 	}
 
 	/**
