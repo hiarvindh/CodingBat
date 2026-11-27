@@ -67,7 +67,14 @@ public class String_1 extends HelperMethods
 	 */
 	public String extraEnd(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 2)
+		{
+			return str + str + str;
+		}
+		else
+		{
+			return extraEnd(str.substring(str.length() - 2));
+		}
 	}
 
 	/**
