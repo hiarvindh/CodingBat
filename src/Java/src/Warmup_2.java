@@ -104,7 +104,14 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String stringBits(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 1)
+		{
+			return str;
+		}
+		else
+		{
+			return str.substring(0, 1) + stringBits(str.substring(2));
+		}
 	}
 
 	/**
