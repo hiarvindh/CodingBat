@@ -300,7 +300,18 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String stringYak(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 3)
+		{
+			return str;
+		}
+		else if(str.charAt(0) == 'y' && str.charAt(2) == 'k')
+		{
+			return stringYak(str.substring(3));
+		}
+		else
+		{
+			return str.substring(0, 1) + stringYak(str.substring(1));
+		}
 	}
 
 	/**
