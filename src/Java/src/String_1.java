@@ -19,7 +19,7 @@ public class String_1 extends HelperMethods
 	 */
 	public String helloName(String name)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return "Hello " + name + "!";
 	}
 
 	/**
