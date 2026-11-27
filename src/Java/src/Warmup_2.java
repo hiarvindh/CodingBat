@@ -366,7 +366,20 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public boolean has271(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int len = nums.length;
+		for(int i = 0; i < len - 1; i++)
+		{
+			if(i + 2 <= len - 1)
+			{
+				int j = Math.abs(nums[i] - 1);
+				int k = Math.abs(j - nums[i + 2]);
+				if(nums[i + 1] == nums[i] + 5 && k <= 2)
+				{
+					return true;
+				}
+			}
+		}
+		return false;
 	}
 
 	/**
