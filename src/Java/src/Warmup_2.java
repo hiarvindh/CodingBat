@@ -283,7 +283,12 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String altPairs(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		StringBuilder buff = new StringBuilder();
+		for(int i = 0; i < str.length(); i += 4)
+		{
+			buff.append(str, i, Math.min(i + 2, str.length()));
+		}
+		return buff.toString();
 	}
 
 	/**
