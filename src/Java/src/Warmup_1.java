@@ -480,7 +480,18 @@ public class Warmup_1 extends HelperMethods
 	 */
 	public String everyNth(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return "";
+		}
+		else if(str.length() < n)
+		{
+			return str.substring(0, 1);
+		}
+		else
+		{
+			return str.substring(0, 1) + everyNth(str.substring(n), n);
+		}
 	}
 
 	/**
