@@ -234,7 +234,18 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public int stringMatch(String a, String b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(a.length() <= 2 || b.length() <= 2)
+		{
+			return 0;
+		}
+		else if(a.startsWith(b.substring(0, 2)))
+		{
+			return 1 + stringMatch(a.substring(1), b.substring(1));
+		}
+		else
+		{
+			return stringMatch(a.substring(1), b.substring(1));
+		}
 	}
 
 	/**
