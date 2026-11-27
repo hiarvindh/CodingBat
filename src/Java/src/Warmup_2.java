@@ -81,7 +81,18 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public boolean doubleX(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 2)
+		{
+			return false;
+		}
+		else if(str.startsWith("x"))
+		{
+			return str.startsWith("xx");
+		}
+		else
+		{
+			return doubleX(str.substring(1));
+		}
 	}
 
 	/**
