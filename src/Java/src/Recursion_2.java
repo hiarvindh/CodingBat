@@ -6,7 +6,7 @@ public class Recursion_2 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nRecursion-2 Methods\n");
+		System.out.println("\n\nRecursion-2 Methods");
 		System.out.println("----------------\n");
 	}
 
