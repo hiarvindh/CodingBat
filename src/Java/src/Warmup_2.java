@@ -58,7 +58,18 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public int countXX(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 2)
+		{
+			return 0;
+		}
+		else if(str.startsWith("xx"))
+		{
+			return 1 + countXX(str.substring(1));
+		}
+		else
+		{
+			return countXX(str.substring(1));
+		}
 	}
 
 	/**
