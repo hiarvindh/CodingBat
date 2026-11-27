@@ -9,7 +9,7 @@ public class Map_1 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nMap-1 Methods\n");
+		System.out.println("\n\nMap-1 Methods");
 		System.out.println("----------------\n");
 	}
 

@@ -8,7 +8,7 @@ public class Array_1 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nArray-1 Methods\n");
+		System.out.println("\n\nArray-1 Methods");
 		System.out.println("----------------\n");
 	}
 

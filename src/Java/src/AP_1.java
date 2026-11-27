@@ -9,7 +9,7 @@ public class AP_1 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nArray-3 Methods\n");
+		System.out.println("\n\nArray-3 Methods");
 		System.out.println("----------------\n");
 	}
 

@@ -6,7 +6,7 @@ public class Logic_1 extends HelperMethods
 {
 	public void welcome()
 	{
-		System.out.println("\n\nLogic-1 Methods\n");
+		System.out.println("\n\nLogic-1 Methods");
 		System.out.println("----------------\n");
 	}
 
