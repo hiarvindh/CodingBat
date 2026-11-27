@@ -257,7 +257,21 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String stringX(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return "";
+		}
+		StringBuilder buff = new StringBuilder();
+		buff.append(str.charAt(0));
+		for(int i = 1; i < str.length() - 1; i++)
+		{
+			if(str.charAt(i) != 'x')
+			{
+				buff.append(str.charAt(i));
+			}
+		}
+		buff.append(str.charAt(str.length() - 1));
+		return buff.toString();
 	}
 
 	/**
