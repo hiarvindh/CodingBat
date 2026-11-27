@@ -38,7 +38,15 @@ public class Warmup_2 extends HelperMethods
 	 */
 	public String frontTimes(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n == 0)
+		{
+			return "";
+		}
+		if(str.length() > 3)
+		{
+			str = str.substring(0, 3);
+		}
+		return str + frontTimes(str, n - 1);
 	}
 
 	/**
