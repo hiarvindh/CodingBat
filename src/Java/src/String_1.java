@@ -354,7 +354,7 @@ public class String_1 extends HelperMethods
 	 */
 	public String lastChars(String a, String b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return (a.isEmpty() ? "@" : a.substring(0, 1)) + (b.isEmpty() ? "@" : b.substring(b.length() - 1));
 	}
 
 	/**
