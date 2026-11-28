@@ -137,7 +137,7 @@ public class String_1 extends HelperMethods
 	public String comboString(String a, String b)
 	{
 		String min = (a.length() < b.length()) ? a : b;
-		String max = (a.length() < b.length()) ? a : b;
+		String max = (a.length() > b.length()) ? a : b;
 		return min + max + min;
 	}
 
