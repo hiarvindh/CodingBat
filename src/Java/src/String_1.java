@@ -379,7 +379,14 @@ public class String_1 extends HelperMethods
 	 */
 	public String lastTwo(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 2)
+		{
+			return "";
+		}
+		else
+		{
+			return str.substring(0, str.length() - 2) + str.substring(str.length() - 1) + str.substring(str.length() - 2, str.length() - 1);
+		}
 	}
 
 	/**
