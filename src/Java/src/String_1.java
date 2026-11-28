@@ -569,7 +569,22 @@ public class String_1 extends HelperMethods
 	 */
 	public String withoutX2(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.startsWith("xx"))
+		{
+			return str.substring(2);
+		}
+		else if(str.startsWith("x"))
+		{
+			return str.substring(1);
+		}
+		else if(str.startsWith("x", 1))
+		{
+			return str.charAt(0) + str.substring(2);
+		}
+		else
+		{
+			return str;
+		}
 	}
 
 	/**
