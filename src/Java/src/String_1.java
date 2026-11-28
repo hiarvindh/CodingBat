@@ -527,7 +527,37 @@ public class String_1 extends HelperMethods
 	 */
 	public String withoutX(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return str;
+		}
+		else if(str.length() == 1)
+		{
+			if(str.equals("x"))
+			{
+				return "";
+			}
+			else
+			{
+				return str;
+			}
+		}
+		else if(str.startsWith("x") && str.endsWith("x"))
+		{
+			return str.substring(1, str.length() - 1);
+		}
+		else if(str.startsWith("x"))
+		{
+			return str.substring(1);
+		}
+		else if(str.endsWith("x"))
+		{
+			return str.substring(0, str.length() - 1);
+		}
+		else
+		{
+			return str;
+		}
 	}
 
 	/**
