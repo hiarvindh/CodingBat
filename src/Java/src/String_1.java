@@ -486,7 +486,17 @@ public class String_1 extends HelperMethods
 	 */
 	public String deFront(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		StringBuilder buff = new StringBuilder();
+		if(str.startsWith("a"))
+		{
+			buff.append("a");
+		}
+		if(str.startsWith("b", 1))
+		{
+			buff.append("b");
+		}
+		buff.append(str.substring(2));
+		return buff.toString();
 	}
 
 	/**
