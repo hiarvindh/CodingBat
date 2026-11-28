@@ -366,7 +366,8 @@ public class String_1 extends HelperMethods
 	 */
 	public String conCat(String a, String b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int len = Math.min(a.length(), b.length());
+		return a.substring(a.length() - len) + b.substring(b.length() - len);
 	}
 
 	/**
