@@ -398,7 +398,18 @@ public class String_1 extends HelperMethods
 	 */
 	public String seeColor(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.startsWith("red"))
+		{
+			return "red";
+		}
+		else if(str.startsWith("blue"))
+		{
+			return "blue";
+		}
+		else
+		{
+			return "";
+		}
 	}
 
 	/**
