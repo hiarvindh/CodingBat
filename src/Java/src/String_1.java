@@ -257,7 +257,7 @@ public class String_1 extends HelperMethods
 	 */
 	public boolean endsLy(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return str.endsWith("ly");
 	}
 
 	/**
