@@ -421,7 +421,11 @@ public class String_1 extends HelperMethods
 	 */
 	public boolean frontAgain(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 2)
+		{
+			return false;
+		}
+		return str.endsWith(str.substring(0, 2));
 	}
 
 	/**
