@@ -467,7 +467,14 @@ public class String_1 extends HelperMethods
 	 */
 	public String without2(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() >= 2 && str.endsWith(str.substring(0, 2)))
+		{
+			return str.substring(2);
+		}
+		else
+		{
+			return str;
+		}
 	}
 
 	/**
