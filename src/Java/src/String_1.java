@@ -331,7 +331,18 @@ public class String_1 extends HelperMethods
 	 */
 	public String atFirst(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return "@@";
+		}
+		else if(str.length() == 1)
+		{
+			return str + "@";
+		}
+		else
+		{
+			return str.substring(0, 2);
+		}
 	}
 
 	/**
