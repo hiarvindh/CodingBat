@@ -200,7 +200,14 @@ public class String_1 extends HelperMethods
 	 */
 	public String theEnd(String str, boolean front)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(front)
+		{
+			return str.substring(0, 1);
+		}
+		else
+		{
+			return str.substring(str.length() - 1);
+		}
 	}
 
 	/**
