@@ -450,7 +450,12 @@ public class String_1 extends HelperMethods
 	 */
 	public String extraFront(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		String sub = str;
+		if(sub.length() > 2)
+		{
+			sub = sub.substring(0, 2);
+		}
+		return sub + sub + sub;
 	}
 
 	/**
