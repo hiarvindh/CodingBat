@@ -162,7 +162,14 @@ public class String_1 extends HelperMethods
 	 */
 	public String left2(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 2)
+		{
+			return str;
+		}
+		else
+		{
+			return str.substring(2) + str.substring(0, 2);
+		}
 	}
 
 	/**
