@@ -412,7 +412,10 @@ public class Array_1 extends HelperMethods
 	 */
 	public int maxTriple(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int max = nums[0];
+		max = Math.max(max, nums[nums.length / 2]);
+		max = Math.max(max, nums[nums.length - 1]);
+		return max;
 	}
 
 	/**
