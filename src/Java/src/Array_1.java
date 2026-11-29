@@ -33,7 +33,14 @@ public class Array_1 extends HelperMethods
 	 */
 	public boolean sameFirstLast(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length == 0)
+		{
+			return false;
+		}
+		else
+		{
+			return nums[0] == nums[nums.length - 1];
+		}
 	}
 
 	/**
