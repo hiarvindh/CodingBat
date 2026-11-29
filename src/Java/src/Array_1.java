@@ -374,7 +374,14 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] swapEnds(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length <= 1)
+		{
+			return nums;
+		}
+		int temp = nums[nums.length - 1];
+		nums[nums.length - 1] = nums[0];
+		nums[0] = temp;
+		return nums;
 	}
 
 	/**
