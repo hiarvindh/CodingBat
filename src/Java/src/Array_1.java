@@ -124,7 +124,12 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] maxEnd3(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int max = Math.max(nums[0], nums[nums.length - 1]);
+		for(int i = 0; i < 2; i++)
+		{
+			nums[i] = max;
+		}
+		return nums;
 	}
 
 	/**
