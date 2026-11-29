@@ -141,7 +141,17 @@ public class Array_1 extends HelperMethods
 	 */
 	public int sum2(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int length = nums.length;
+		if(length > 2)
+		{
+			length = 2;
+		}
+		int sum = 0;
+		for(int i = 0; i < length; i++)
+		{
+			sum += nums[i];
+		}
+		return sum;
 	}
 
 	/**
