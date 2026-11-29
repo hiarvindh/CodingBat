@@ -393,7 +393,14 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] midThree(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length <= 3)
+		{
+			return nums;
+		}
+		else
+		{
+			return new int[] {nums[nums.length / 2 - 1], nums[nums.length / 2], nums[nums.length / 2 + 1]};
+		}
 	}
 
 	/**
