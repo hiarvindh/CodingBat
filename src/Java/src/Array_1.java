@@ -62,7 +62,7 @@ public class Array_1 extends HelperMethods
 	 */
 	public boolean commonEnd(int[] a, int[] b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return (a[0] == b[0]) || (a[a.length - 1] == b[b.length - 1]);
 	}
 
 	/**
