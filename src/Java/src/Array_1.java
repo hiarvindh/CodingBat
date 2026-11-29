@@ -330,7 +330,17 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] makeMiddle(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length <= 2)
+		{
+			return nums;
+		}
+		else
+		{
+			int[] newArray = new int[2];
+			newArray[0] = nums[nums.length / 2 - 1];
+			newArray[1] = nums[nums.length / 2];
+			return newArray;
+		}
 	}
 
 	/**
