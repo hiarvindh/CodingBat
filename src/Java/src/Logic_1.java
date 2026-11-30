@@ -61,7 +61,12 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean squirrelPlay(int temp, boolean isSummer)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int lower = 60, upper = 90;
+		if(isSummer)
+		{
+			upper = 100;
+		}
+		return temp >= lower && temp <= upper;
 	}
 
 	/**
