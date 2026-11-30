@@ -493,7 +493,18 @@ public class Logic_1 extends HelperMethods
 	 */
 	public int greenTicket(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(a == b && b == c)
+		{
+			return 20;
+		}
+		else if(a == b || b == c || a == c)
+		{
+			return 10;
+		}
+		else
+		{
+			return 0;
+		}
 	}
 
 	/**
