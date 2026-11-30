@@ -540,7 +540,45 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean shareDigit(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] aVals = splitInt(a);
+		int[] bVals = splitInt(b);
+		for(int aVal : aVals)
+		{
+			for(int bVal : bVals)
+			{
+				if(aVal == bVal)
+				{
+					return true;
+				}
+			}
+		}
+		return false;
+	}
+	private int length(int a)
+	{
+		if(a < 0)
+		{
+			return length(a * -1);
+		}
+		else if(a <= 9)
+		{
+			return 1;
+		}
+		else
+		{
+			return 1 + length(a / 10);
+		}
+	}
+	private int[] splitInt(int a)
+	{
+		int len = length(a);
+		int[] values = new int[len];
+		for(int i = 0; i < len; i++)
+		{
+			values[i] = a % 10;
+			a /= 10;
+		}
+		return values;
 	}
 
 	/**
