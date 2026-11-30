@@ -214,7 +214,13 @@ public class String_2 extends HelperMethods
 	 */
 	public String repeatEnd(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		String sub = str.substring(str.length() - n);
+		StringBuilder buff = new StringBuilder();
+		for(int i = 0; i < n; i++)
+		{
+			buff.append(sub);
+		}
+		return buff.toString();
 	}
 
 	/**
