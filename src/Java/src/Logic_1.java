@@ -358,7 +358,14 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean inOrder(int a, int b, int c, boolean bOk)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(c <= b)
+		{
+			return false;
+		}
+		else
+		{
+			return bOk || b > a;
+		}
 	}
 
 	/**
