@@ -195,7 +195,13 @@ public class Logic_2 extends HelperMethods
 	 */
 	public int makeChocolate(int small, int big, int goal)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int bigUsed = Math.min(big, goal / 5);
+		int remaining = goal - 5 * bigUsed;
+		if(remaining <= small)
+		{
+			return remaining;
+		}
+		return -1;
 	}
 
 	/**
