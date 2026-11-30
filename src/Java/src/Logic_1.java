@@ -122,7 +122,18 @@ public class Logic_1 extends HelperMethods
 	 */
 	public String alarmClock(int day, boolean vacation)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(vacation && ((day == 0) || (day == 6)))
+		{
+			return "off";
+		}
+		else if(vacation || ((day == 0) || (day == 6)))
+		{
+			return "10:00";
+		}
+		else
+		{
+			return "7:00";
+		}
 	}
 
 	/**
