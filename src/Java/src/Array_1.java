@@ -495,7 +495,18 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] front11(int[] a, int[] b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int arrayLength = ((a.length > 0) ? 1 : 0) + ((b.length > 0) ? 1 : 0);
+		int[] newArray = new int[arrayLength];
+		int currentSize = 0;
+		if(a.length > 0)
+		{
+			newArray[currentSize++] = a[0];
+		}
+		if(b.length > 0)
+		{
+			newArray[currentSize++] = b[0];
+		}
+		return newArray;
 	}
 
 	/**
