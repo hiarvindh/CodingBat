@@ -62,7 +62,19 @@ public class String_2 extends HelperMethods
 	 */
 	public boolean catDog(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int cats = 0, dogs = 0;
+		for(int i = 0; i < str.length() - 2; i++)
+		{
+			if(str.startsWith("cat", i))
+			{
+				cats++;
+			}
+			else if(str.startsWith("dog", i))
+			{
+				dogs++;
+			}
+		}
+		return cats == dogs;
 	}
 
 	/**
