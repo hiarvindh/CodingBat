@@ -255,7 +255,22 @@ public class String_2 extends HelperMethods
 	 */
 	public String repeatSeparator(String word, String sep, int count)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(count < 0)
+		{
+			throw new IllegalArgumentException("count must be greater than or equal to 0");
+		}
+		else if(count == 0)
+		{
+			return "";
+		}
+		else if(count == 1)
+		{
+			return word;
+		}
+		else
+		{
+			return word + sep + repeatSeparator(word, sep, count - 1);
+		}
 	}
 
 	/**
