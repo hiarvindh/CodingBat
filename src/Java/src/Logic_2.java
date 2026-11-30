@@ -33,7 +33,20 @@ public class Logic_2 extends HelperMethods
 	 */
 	public int loneSum(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int sum = 0;
+		if(a != b && a != c)
+		{
+			sum += a;
+		}
+		if(b != a && b != c)
+		{
+			sum += b;
+		}
+		if(c != a && c != b)
+		{
+			sum += c;
+		}
+		return sum;
 	}
 
 	/**
