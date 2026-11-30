@@ -212,7 +212,7 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean less20(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return n % 20 >= 18;
 	}
 
 	/**
@@ -224,7 +224,7 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean nearTen(int num)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return (num % 10 <= 2) || (num % 10 >= 8);
 	}
 
 	/**
