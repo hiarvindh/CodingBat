@@ -443,7 +443,18 @@ public class Logic_1 extends HelperMethods
 	 */
 	public int maxMod5(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(a == b)
+		{
+			return 0;
+		}
+		else if(a % 5 == b % 5)
+		{
+			return Math.min(a, b);
+		}
+		else
+		{
+			return Math.max(a, b);
+		}
 	}
 
 	/**
