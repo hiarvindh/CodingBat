@@ -171,7 +171,19 @@ public class String_2 extends HelperMethods
 	 */
 	public boolean xyBalance(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		boolean foundLoneX = false;
+		for(int i = 0; i < str.length(); i++)
+		{
+			if(str.charAt(i) == 'x')
+			{
+				foundLoneX = true;
+			}
+			else if(str.charAt(i) == 'y')
+			{
+				foundLoneX = false;
+			}
+		}
+		return !foundLoneX;
 	}
 
 	/**
