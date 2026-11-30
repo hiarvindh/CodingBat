@@ -427,7 +427,13 @@ public class Array_1 extends HelperMethods
 	 */
 	public int[] frontPiece(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length <= 2)
+		{
+			return nums;
+		}
+		int[] newArray = new int[2];
+		System.arraycopy(nums, 0, newArray, 0, 2);
+		return newArray;
 	}
 
 	/**
