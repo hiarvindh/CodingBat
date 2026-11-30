@@ -86,7 +86,18 @@ public class String_2 extends HelperMethods
 	 */
 	public int countCode(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 3)
+		{
+			return 0;
+		}
+		else if(str.startsWith("co") && str.charAt(3) == 'e')
+		{
+			return 1 + countCode(str.substring(4));
+		}
+		else
+		{
+			return countCode(str.substring(1));
+		}
 	}
 
 	/**
