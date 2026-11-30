@@ -325,9 +325,34 @@ public class String_2 extends HelperMethods
 	 * getSandwich("xxbreadjambreadyy") → "jam"
 	 * getSandwich("xxbreadyy") → ""
 	 */
+	private final String bread = "bread"; // Change this to whatever delimiter you want to test this method with
 	public String getSandwich(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		// If {bread} is null, {str} is null, {bread} is an empty String, or {str} is too short to hold 2 occurrences of {bread} AND some filling, return an empty String by default.
+		if(bread == null || str == null || bread.isEmpty() || str.length() <= 2 * bread.length())
+		{
+			return "";
+		}
+		// If {str} starts with {bread} AND ends with {bread}, return the filling.
+		else if(str.startsWith(bread) && str.endsWith(bread))
+		{
+			return str.substring(bread.length(), str.length() - bread.length());
+		}
+		// If {str} starts with {bread} but doesn't end with {bread}, call the method again, removing the last character from {str}.
+		else if(str.startsWith(bread))
+		{
+			return getSandwich(str.substring(0, str.length() - 1));
+		}
+		// If {str} ends with {bread} but doesn't start with {bread}, call the method again, removing the first character from {str}.
+		else if(str.endsWith(bread))
+		{
+			return getSandwich(str.substring(1));
+		}
+		// If {str} neither starts nor ends with {bread}, call the method again, removing the first character and last character from {str}.
+		else
+		{
+			return getSandwich(str.substring(1, str.length() - 1));
+		}
 	}
 
 	/**
