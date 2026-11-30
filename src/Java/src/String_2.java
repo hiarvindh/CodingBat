@@ -282,7 +282,15 @@ public class String_2 extends HelperMethods
 	 */
 	public boolean prefixAgain(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		String pre = str.substring(0, n);
+		for(int i = 1; i < str.length() - n; i++)
+		{
+			if(str.startsWith(pre, i))
+			{
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
