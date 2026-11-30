@@ -149,6 +149,17 @@ public class Logic_2 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private int fixInt(int a)
+	{
+		if((a < 0) || (a > 21))
+		{
+			return 0;
+		}
+		else
+		{
+			return a;
+		}
+	}
 
 	/**
 	 * Given three ints, a b c, one of them is small, one is medium and one is large. Return true if the three values are evenly spaced, so the difference between small and medium is the same as the difference between medium and large.
