@@ -290,7 +290,24 @@ public class Logic_1 extends HelperMethods
 	 */
 	public String fizzString(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		boolean startF = (str.startsWith("f"));
+		boolean endB = (str.endsWith("b"));
+		if(startF && endB)
+		{
+			return "FizzBuzz";
+		}
+		else if(startF)
+		{
+			return "Fizz";
+		}
+		else if(endB)
+		{
+			return "Buzz";
+		}
+		else
+		{
+			return str;
+		}
 	}
 
 	/**
