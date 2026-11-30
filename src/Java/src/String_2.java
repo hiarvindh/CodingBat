@@ -25,7 +25,7 @@ public class String_2 extends HelperMethods
 		}
 		else
 		{
-			return str.charAt(0) + str.substring(0, 1) + doubleChar(str.substring(1));
+			return str.substring(0, 1) + str.substring(0, 1) + doubleChar(str.substring(1));
 		}
 	}
 
