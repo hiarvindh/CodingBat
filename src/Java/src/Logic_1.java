@@ -420,7 +420,18 @@ public class Logic_1 extends HelperMethods
 	 */
 	public int withoutDoubles(int die1, int die2, boolean noDoubles)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(noDoubles && die1 == die2)
+		{
+			if(die1 == 6)
+			{
+				die1 = 1;
+			}
+			else
+			{
+				die1 += 1;
+			}
+		}
+		return die1 + die2;
 	}
 
 	/**
