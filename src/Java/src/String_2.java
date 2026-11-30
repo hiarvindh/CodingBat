@@ -195,7 +195,14 @@ public class String_2 extends HelperMethods
 	 */
 	public String mixString(String a, String b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(a.isEmpty() || b.isEmpty())
+		{
+			return a + b;
+		}
+		else
+		{
+			return a.substring(0, 1) + b.substring(0, 1) + mixString(a.substring(1), b.substring(1));
+		}
 	}
 
 	/**
