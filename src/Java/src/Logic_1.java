@@ -19,7 +19,14 @@ public class Logic_1 extends HelperMethods
 	 */
 	public boolean cigarParty(int cigars, boolean isWeekend)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(cigars < 40)
+		{
+			return false;
+		}
+		else
+		{
+			return isWeekend || (cigars <= 60);
+		}
 	}
 
 	/**
