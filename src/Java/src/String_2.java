@@ -121,7 +121,22 @@ public class String_2 extends HelperMethods
 	 */
 	public boolean xyzThere(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 3)
+		{
+			return false;
+		}
+		else if(str.startsWith(".xyz"))
+		{
+			return xyzThere(str.substring(4));
+		}
+		else if(str.startsWith("xyz"))
+		{
+			return true;
+		}
+		else
+		{
+			return xyzThere(str.substring(1));
+		}
 	}
 
 	/**
