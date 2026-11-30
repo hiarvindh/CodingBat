@@ -131,7 +131,11 @@ public class Logic_2 extends HelperMethods
 	 */
 	public boolean closeFar(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		boolean bClose = Math.abs(a - b) <= 1;
+		boolean cClose = Math.abs(a - c) <= 1;
+		boolean bFar = Math.abs(a - b) >= 2 && Math.abs(b - c) >= 2;
+		boolean cFar = Math.abs(a - c) >= 2 && Math.abs(b - c) >= 2;
+		return (bClose && cFar) || (cClose && bFar);
 	}
 
 	/**
