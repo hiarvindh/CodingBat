@@ -108,7 +108,18 @@ public class Logic_2 extends HelperMethods
 	 */
 	public int roundSum(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+	throw new UnsupportedOperationException("Not supported yet.");
+	}
+	public int round10(int a)
+	{
+		if(a % 10 >= 5)
+		{
+			return (a / 10 + 1) * 10;
+		}
+		else
+		{
+			return a / 10 * 10;
+		}
 	}
 
 	/**
