@@ -148,7 +148,18 @@ public class String_2 extends HelperMethods
 	 */
 	public boolean bobThere(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 3)
+		{
+			return false;
+		}
+		else if(str.charAt(0) == 'b' && str.charAt(2) == 'b')
+		{
+			return true;
+		}
+		else
+		{
+			return bobThere(str.substring(1));
+		}
 	}
 
 	/**
