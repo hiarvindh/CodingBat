@@ -147,7 +147,7 @@ public class Logic_2 extends HelperMethods
 	 */
 	public int blackjack(int a, int b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return Math.max(fixInt(a), fixInt(b));
 	}
 	private int fixInt(int a)
 	{
