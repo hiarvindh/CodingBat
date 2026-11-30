@@ -85,7 +85,7 @@ public class Logic_2 extends HelperMethods
 	 */
 	public int noTeenSum(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return fixTeen(a) + fixTeen(b) + fixTeen(c);
 	}
 	public int fixTeen(int n)
 	{
