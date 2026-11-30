@@ -170,7 +170,20 @@ public class Logic_2 extends HelperMethods
 	 */
 	public boolean evenlySpaced(int a, int b, int c)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int min = a, mid = b, max = c;
+		min = Math.min(min, b);
+		min = Math.min(min, c);
+		max = Math.max(max, a);
+		max = Math.max(max, b);
+		if(a != min && a != max)
+		{
+			mid = a;
+		}
+		if(c != min && c != max)
+		{
+			mid = c;
+		}
+		return min - mid == mid - max;
 	}
 
 	/**
