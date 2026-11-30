@@ -232,7 +232,18 @@ public class String_2 extends HelperMethods
 	 */
 	public String repeatFront(String str, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n < 0)
+		{
+			throw new IllegalArgumentException("n must be greater than or equal to 0");
+		}
+		else if(n == 0)
+		{
+			return "";
+		}
+		else
+		{
+			return str.substring(0, n) + repeatFront(str, n - 1);
+		}
 	}
 
 	/**
