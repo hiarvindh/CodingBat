@@ -118,7 +118,30 @@ public class String_3 extends HelperMethods
 	 */
 	public boolean gHappy(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return true;
+		}
+		if(str.length() == 1)
+		{
+			return !(str.equals("g"));
+		}
+		if(str.startsWith("g") && !(str.startsWith("gg")))
+		{
+			return false;
+		}
+		for(int i = 1; i < str.length() - 1; i++)
+		{
+			if(str.charAt(i) == 'g' && !((str.charAt(i - 1) == 'g') || (str.charAt(i + 1) == 'g')))
+			{
+				return false;
+			}
+		}
+		if(str.endsWith("g"))
+		{
+			return str.endsWith("gg");
+		}
+		return true;
 	}
 
 	/**
