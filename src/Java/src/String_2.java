@@ -409,7 +409,14 @@ public class String_2 extends HelperMethods
 	 */
 	public String zipZap(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.charAt(0) == 'z' && str.charAt(2) == 'p')
+		{
+			return "zp" + zipZap(str.substring(3));
+		}
+		else
+		{
+			return str.substring(0, 1) + zipZap(str.substring(1));
+		}
 	}
 
 	/**
