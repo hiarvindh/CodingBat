@@ -458,7 +458,22 @@ public class String_2 extends HelperMethods
 	 */
 	public String plusOut(String str, String word)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null || word == null)
+		{
+			throw new NullPointerException("str or word is null");
+		}
+		else if(str.isEmpty())
+		{
+			return "";
+		}
+		else if(str.startsWith(word))
+		{
+			return word + plusOut(str.substring(word.length()), word);
+		}
+		else
+		{
+			return "+" + plusOut(str.substring(1), word);
+		}
 	}
 
 	/**
