@@ -245,7 +245,21 @@ public class String_3 extends HelperMethods
 	 */
 	public int maxBlock(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int best = 0;
+		int current = 0;
+		for(int i = 0; i < str.length(); i++)
+		{
+			if(i > 0 && str.charAt(i) == str.charAt(i - 1))
+			{
+				current++;
+			}
+			else
+			{
+				current = 1;
+			}
+			best = Math.max(best, current);
+		}
+		return best;
 	}
 
 	/**
