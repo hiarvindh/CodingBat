@@ -153,7 +153,18 @@ public class String_3 extends HelperMethods
 	 */
 	public int countTriple(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() < 3)
+		{
+			return 0;
+		}
+		else if((str.charAt(0) == str.charAt(1)) && (str.charAt(1) == str.charAt(2)))
+		{
+			return 1 + countTriple(str.substring(1));
+		}
+		else
+		{
+			return countTriple(str.substring(1));
+		}
 	}
 
 	/**
