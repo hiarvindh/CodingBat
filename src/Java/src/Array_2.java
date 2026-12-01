@@ -21,6 +21,10 @@ public class Array_2 extends HelperMethods
 	 */
 	public int countEvens(int[] nums)
 	{
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
 		int evens = 0;
 		for(int num : nums)
 		{
@@ -41,6 +45,10 @@ public class Array_2 extends HelperMethods
 	 */
 	public int bigDiff(int[] nums)
 	{
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
 		int min = Integer.MAX_VALUE;
 		int max = Integer.MIN_VALUE;
 		for(int num : nums)
@@ -66,6 +74,10 @@ public class Array_2 extends HelperMethods
 	 */
 	public int centeredAverage(int[] nums)
 	{
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
 		int sum = 0;
 		int min = Integer.MAX_VALUE;
 		int max = Integer.MIN_VALUE;
@@ -87,6 +99,10 @@ public class Array_2 extends HelperMethods
 	 */
 	public int sum13(int[] nums)
 	{
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
 		int sum = 0;
 		int i = 0;
 		while(i < nums.length)
@@ -113,6 +129,10 @@ public class Array_2 extends HelperMethods
 	 */
 	public int sum67(int[] nums)
 	{
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
 		boolean found6 = false;
 		int sum = 0;
 		for(int num : nums)
