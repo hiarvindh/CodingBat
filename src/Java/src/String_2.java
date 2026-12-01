@@ -409,7 +409,11 @@ public class String_2 extends HelperMethods
 	 */
 	public String zipZap(String str)
 	{
-		if(str.charAt(0) == 'z' && str.charAt(2) == 'p')
+		if(str.length() < 3)
+		{
+			return str;
+		}
+		else if(str.charAt(0) == 'z' && str.charAt(2) == 'p')
 		{
 			return "zp" + zipZap(str.substring(3));
 		}
