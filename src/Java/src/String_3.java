@@ -223,7 +223,17 @@ public class String_3 extends HelperMethods
 	 */
 	public String mirrorEnds(String string)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		for(int len = string.length(); len > 0; len--)
+		{
+			String front = string.substring(0, len);
+			String back = string.substring(string.length() - len);
+			String reversedBack = new StringBuilder(back).reverse().toString();
+			if(front.equals(reversedBack))
+			{
+				return front;
+			}
+		}
+		return "";
 	}
 
 	/**
