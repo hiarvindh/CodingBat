@@ -253,7 +253,12 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] fizzArray(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = new int[n];
+		for(int i = 0; i < n; i++)
+		{
+			newArray[i] = i;
+		}
+		return newArray;
 	}
 
 	/**
@@ -265,7 +270,14 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean only14(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		for(int num : nums)
+		{
+			if(num != 1 && num != 4)
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 
 	/**
