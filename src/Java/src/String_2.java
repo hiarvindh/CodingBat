@@ -428,28 +428,25 @@ public class String_2 extends HelperMethods
 	 */
 	public String starOut(String str)
 	{
-		public String starOut(String str)
+		String result = "";
+		int i = 0;
+		while(i < str.length())
 		{
-			String result = "";
-			int i = 0;
-			while(i < str.length())
+			if(str.charAt(i) == '*')
 			{
-				if(str.charAt(i) == '*')
+				if(!result.isEmpty())
 				{
-					if(!result.isEmpty())
-					{
-						result = result.substring(0, result.length() - 1);
-					}
-					i += 2;
+					result = result.substring(0, result.length() - 1);
 				}
-				else
-				{
-					result += str.charAt(i);
-					i++;
-				}
+				i += 2;
 			}
-			return result;
+			else
+			{
+				result += str.charAt(i);
+				i++;
+			}
 		}
+		return result;
 	}
 
 	/**
