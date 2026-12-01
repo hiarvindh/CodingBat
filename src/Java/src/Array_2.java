@@ -289,7 +289,12 @@ public class Array_2 extends HelperMethods
 	 */
 	public String[] fizzArray2(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		String[] values = new String[n];
+		for(int i = 0; i < n; i++)
+		{
+			values[i] = String.valueOf(i);
+		}
+		return values;
 	}
 
 	/**
