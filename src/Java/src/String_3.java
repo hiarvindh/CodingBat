@@ -19,7 +19,35 @@ public class String_3 extends HelperMethods
 	 */
 	public int countYZ(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		StringBuilder currentString = new StringBuilder();
+		str = str.toLowerCase();
+		int count = 0;
+		String current;
+		for(int i = 0; i < str.length(); i++)
+		{
+			if(Character.isLetter(str.charAt(i)))
+			{
+				currentString.append(str.charAt(i));
+			}
+			else if(currentString.length() > 0)
+			{
+				current = currentString.toString();
+				if(current.endsWith("y") || current.endsWith("z"))
+				{
+					count++;
+				}
+				currentString.setLength(0);
+			}
+		}
+		if(!currentString.isEmpty())
+		{
+			current = currentString.toString();
+			if(current.endsWith("y") || current.endsWith("z"))
+			{
+				count++;
+			}
+		}
+		return count;
 	}
 
 	/**
