@@ -113,7 +113,24 @@ public class Array_2 extends HelperMethods
 	 */
 	public int sum67(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		boolean found6 = false;
+		int sum = 0;
+		for(int num : nums)
+		{
+			if(num == 6)
+			{
+				found6 = true;
+			}
+			else if(found6 && num == 7)
+			{
+				found6 = false;
+			}
+			else if(!found6)
+			{
+				sum += num;
+			}
+		}
+		return sum;
 	}
 
 	/**
