@@ -59,7 +59,22 @@ public class String_3 extends HelperMethods
 	 */
 	public String withoutString(String base, String remove)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(base == null || remove == null)
+		{
+			throw new NullPointerException("You MUST provide non-null base and remove values");
+		}
+		else if(base.isEmpty() || remove.isEmpty())
+		{
+			return base;
+		}
+		else if(base.toLowerCase().startsWith(remove.toLowerCase()))
+		{
+			return withoutString(base.substring(remove.length()), remove);
+		}
+		else
+		{
+			return base.substring(0, 1) + withoutString(base.substring(1), remove);
+		}
 	}
 
 	/**
