@@ -489,7 +489,23 @@ public class String_2 extends HelperMethods
 	 */
 	public String wordEnds(String str, String word)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		StringBuilder buff = new StringBuilder();
+		for(int i = 0; i <= str.length() - word.length(); i++)
+		{
+			if(str.startsWith(word, i))
+			{
+				if(i > 0)
+				{
+					buff.append(str.charAt(i - 1));
+				}
+				int after = i + word.length();
+				if(after < str.length())
+				{
+					buff.append(str.charAt(after));
+				}
+			}
+		}
+		return buff.toString();
 	}
 
 	/**
