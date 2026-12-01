@@ -21,7 +21,15 @@ public class Array_2 extends HelperMethods
 	 */
 	public int countEvens(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int evens = 0;
+		for(int num : nums)
+		{
+			if(num % 2 == 0)
+			{
+				evens++;
+			}
+		}
+		return evens;
 	}
 
 	/**
