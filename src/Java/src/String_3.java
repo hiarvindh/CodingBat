@@ -206,7 +206,12 @@ public class String_3 extends HelperMethods
 	 */
 	public String sameEnds(String string)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int i = string.length() / 2;
+		while(i > 0 && !(string.endsWith(string.substring(0, i))))
+		{
+			i--;
+		}
+		return string.substring(0, i);
 	}
 
 	/**
