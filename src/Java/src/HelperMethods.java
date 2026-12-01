@@ -58,6 +58,22 @@ public class HelperMethods
 		return sb.append("}").toString();
 	}
 
+	public static String quoteArray(String[] array)
+	{
+		StringBuilder buff = new StringBuilder();
+		buff.append("[");
+		for(int i = 0; i < array.length; i++)
+		{
+			buff.append("\"").append(array[i]).append("\"");
+			if(i !=  array.length - 1)
+			{
+				buff.append(", ");
+			}
+		}
+		buff.append("]");
+		return buff.toString();
+	}
+
 	/**
 	 * Warmup_1.java Helper Methods
 	 */
