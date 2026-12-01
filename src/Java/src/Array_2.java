@@ -162,7 +162,22 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean has22(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("nums is null");
+		}
+		if(nums.length < 2)
+		{
+			return false;
+		}
+		for(int i = 0; i < nums.length - 1; i++)
+		{
+			if(nums[i] == 2 && nums[i + 1] == 2)
+			{
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
