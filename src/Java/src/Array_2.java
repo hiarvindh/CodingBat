@@ -208,7 +208,15 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean sum28(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int count2 = 0;
+		for(int num : nums)
+		{
+			if(num == 2)
+			{
+				count2++;
+			}
+		}
+		return count2 == 4;
 	}
 
 	/**
