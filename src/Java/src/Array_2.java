@@ -66,7 +66,16 @@ public class Array_2 extends HelperMethods
 	 */
 	public int centeredAverage(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int sum = 0;
+		int min = Integer.MAX_VALUE;
+		int max = Integer.MIN_VALUE;
+		for(int num : nums)
+		{
+			sum += num;
+			min = Math.min(min, num);
+			max = Math.max(max, num);
+		}
+		return (sum - min - max) / (nums.length - 2);
 	}
 
 	/**
