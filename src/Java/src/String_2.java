@@ -386,7 +386,18 @@ public class String_2 extends HelperMethods
 	 */
 	public String oneTwo(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.length() <= 2)
+		{
+			return "";
+		}
+		else if(str.length() == 3)
+		{
+			return str.substring(1) + str.substring(0, 1);
+		}
+		else
+		{
+			return str.substring(1, 3) + str.substring(0, 1) + oneTwo(str.substring(3));
+		}
 	}
 
 	/**
