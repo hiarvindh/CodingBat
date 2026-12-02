@@ -416,7 +416,19 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean has12(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		boolean found = false;
+		for(int num : nums)
+		{
+			if(num == 1)
+			{
+				found = true;
+			}
+			if(found && num == 2)
+			{
+				return found;
+			}
+		}
+		return found;
 	}
 
 	/**
