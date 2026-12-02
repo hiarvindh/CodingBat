@@ -21,7 +21,19 @@ public class Array_3 extends HelperMethods
 	 */
 	public int maxSpan(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int best = 0;
+		for(int i = 0; i < nums.length; i++)
+		{
+			for(int j = nums.length - 1; j >= i; j--)
+			{
+				if(nums[j] == nums[i])
+				{
+					best = Math.max(best, j - i + 1);
+					break;
+				}
+			}
+		}
+		return best;
 	}
 
 	/**
