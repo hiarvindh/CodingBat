@@ -448,7 +448,15 @@ public class AP_1 extends HelperMethods
 	 */
 	public int bigHeights(int[] heights, int start, int end)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int countBig = 0;
+		for(int i = start; i < end; i++)
+		{
+			if(Math.abs(heights[i] - heights[i + 1]) >= 5)
+			{
+				countBig++;
+			}
+		}
+		return countBig;
 	}
 
 	/**
