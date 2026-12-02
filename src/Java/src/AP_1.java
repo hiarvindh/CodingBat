@@ -202,7 +202,15 @@ public class AP_1 extends HelperMethods
 	 */
 	public boolean dividesSelf(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] values = splitInt(n);
+		for(int value : values)
+		{
+			if(value == 0 || n % value != 0)
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 	private int length(int n)
 	{
