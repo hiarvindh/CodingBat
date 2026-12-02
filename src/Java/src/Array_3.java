@@ -73,7 +73,24 @@ public class Array_3 extends HelperMethods
 	 */
 	public int[] fix45(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		for(int i = 0; i < nums.length - 1; i++)
+		{
+			if(nums[i] == 4 && nums[i + 1] != 5)
+			{
+				for(int j = 0; j < nums.length; j++)
+				{
+					boolean afterFour = j > 0 && nums[j - 1] == 4;
+					if(nums[j] == 5 && j != i + 1 && !afterFour)
+					{
+						int temp = nums[i + 1];
+						nums[i + 1] = nums[j];
+						nums[j] = temp;
+						break;
+					}
+				}
+			}
+		}
+		return nums;
 	}
 
 	/**
