@@ -175,7 +175,22 @@ public class AP_1 extends HelperMethods
 	 */
 	public boolean hasOne(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n < 0)
+		{
+			throw new IllegalArgumentException("Negative number input attempt");
+		}
+		else if(n == 0)
+		{
+			return false;
+		}
+		else if(n % 10 == 1)
+		{
+			return true;
+		}
+		else
+		{
+			return hasOne(n / 10);
+		}
 	}
 
 	/**
