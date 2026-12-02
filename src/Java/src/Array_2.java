@@ -725,7 +725,15 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] notAlone(int[] nums, int val)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] result = nums.clone();
+		for(int i = 1; i < nums.length - 1; i++)
+		{
+			if(nums[i] == val && nums[i - 1] != val && nums[i + 1] != val)
+			{
+				result[i] = Math.max(nums[i - 1], nums[i + 1]);
+			}
+		}
+		return result;
 	}
 
 	/**
