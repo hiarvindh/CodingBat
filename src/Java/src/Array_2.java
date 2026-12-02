@@ -1316,17 +1316,17 @@ public class Array_2 extends HelperMethods
 		System.out.println("evenOdd([2, 1]) -> " + Arrays.toString(evenOdd(new int[]{2, 1})));
 		System.out.println("evenOdd([]) -> " + Arrays.toString(evenOdd(new int[]{})));
 		printMethod("fizzBuzz");
-		System.out.println("fizzBuzz(1, 6) -> " + Arrays.toString(fizzBuzz(1, 6)));
-		System.out.println("fizzBuzz(1, 8) -> " + Arrays.toString(fizzBuzz(1, 8)));
-		System.out.println("fizzBuzz(1, 11) -> " + Arrays.toString(fizzBuzz(1, 11)));
-		System.out.println("fizzBuzz(1, 16) -> " + Arrays.toString(fizzBuzz(1, 16)));
-		System.out.println("fizzBuzz(1, 4) -> " + Arrays.toString(fizzBuzz(1, 4)));
-		System.out.println("fizzBuzz(1, 2) -> " + Arrays.toString(fizzBuzz(1, 2)));
-		System.out.println("fizzBuzz(50, 56) -> " + Arrays.toString(fizzBuzz(50, 56)));
-		System.out.println("fizzBuzz(15, 17) -> " + Arrays.toString(fizzBuzz(15, 17)));
-		System.out.println("fizzBuzz(30, 36) -> " + Arrays.toString(fizzBuzz(30, 36)));
-		System.out.println("fizzBuzz(1000, 1006) -> " + Arrays.toString(fizzBuzz(1000, 1006)));
-		System.out.println("fizzBuzz(99, 102) -> " + Arrays.toString(fizzBuzz(99, 102)));
-		System.out.println("fizzBuzz(14, 20) -> " + Arrays.toString(fizzBuzz(14, 20)));
+		System.out.println("fizzBuzz(1, 6) -> " + quoteArray(fizzBuzz(1, 6)));
+		System.out.println("fizzBuzz(1, 8) -> " + quoteArray(fizzBuzz(1, 8)));
+		System.out.println("fizzBuzz(1, 11) -> " + quoteArray(fizzBuzz(1, 11)));
+		System.out.println("fizzBuzz(1, 16) -> " + quoteArray(fizzBuzz(1, 16)));
+		System.out.println("fizzBuzz(1, 4) -> " + quoteArray(fizzBuzz(1, 4)));
+		System.out.println("fizzBuzz(1, 2) -> " + quoteArray(fizzBuzz(1, 2)));
+		System.out.println("fizzBuzz(50, 56) -> " + quoteArray(fizzBuzz(50, 56)));
+		System.out.println("fizzBuzz(15, 17) -> " + quoteArray(fizzBuzz(15, 17)));
+		System.out.println("fizzBuzz(30, 36) -> " + quoteArray(fizzBuzz(30, 36)));
+		System.out.println("fizzBuzz(1000, 1006) -> " + quoteArray(fizzBuzz(1000, 1006)));
+		System.out.println("fizzBuzz(99, 102) -> " + quoteArray(fizzBuzz(99, 102)));
+		System.out.println("fizzBuzz(14, 20) -> " + quoteArray(fizzBuzz(14, 20)));
 	}
 }
