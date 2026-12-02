@@ -89,6 +89,15 @@ public class AP_1 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private int average(int[] scores, int start, int end)
+	{
+		int sum = 0;
+		for(int i = start; i < end; i++)
+		{
+			sum += scores[i];
+		}
+		return sum / (end - start);
+	}
 
 	/**
 	 * Given an array of strings, return the count of the number of strings with the given length.
