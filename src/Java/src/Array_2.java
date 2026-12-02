@@ -425,7 +425,7 @@ public class Array_2 extends HelperMethods
 			}
 			if(found && num == 2)
 			{
-				return found;
+				return true;
 			}
 		}
 		return found;
