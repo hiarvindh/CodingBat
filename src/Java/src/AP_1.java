@@ -204,6 +204,19 @@ public class AP_1 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private int length(int n)
+	{
+		if(n < 0)
+		{
+			n *= -1;
+		}
+		else if(n <= 9)
+		{
+			return 1;
+		}
+		return 1 + length(n / 10);
+	}
+
 
 	/**
 	 * Given an array of positive ints, return a new array of length "count" containing the first even numbers from the original array. The original array will contain at least "count" even numbers.
