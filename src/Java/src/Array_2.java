@@ -795,7 +795,20 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] zeroMax(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = nums.clone();
+		int maxOdd = -1;
+		for(int i = newArray.length - 1; i >= 0; i--)
+		{
+			if(newArray[i] % 2 != 0)
+			{
+				maxOdd = Math.max(maxOdd, newArray[i]);
+			}
+			else if(newArray[i] == 0 && maxOdd != -1)
+			{
+				newArray[i] = maxOdd;
+			}
+		}
+		return newArray;
 	}
 
 	/**
