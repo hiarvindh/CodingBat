@@ -820,7 +820,25 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] evenOdd(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = new int[nums.length];
+		int currentSize = 0;
+		for(int num : nums)
+		{
+			if(num % 2 == 0)
+			{
+				newArray[currentSize] = num;
+				currentSize++;
+			}
+		}
+		for(int num : nums)
+		{
+			if(num % 2 == 1)
+			{
+				newArray[currentSize] = num;
+				currentSize++;
+			}
+		}
+		return newArray;
 	}
 
 	/**
