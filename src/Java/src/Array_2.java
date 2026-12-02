@@ -609,7 +609,15 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] fizzArray3(int start, int end)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int length = end - start;
+		int[] values = new int[length];
+		int j = start;
+		for(int i = 0; i < length; i++)
+		{
+			values[i] = j;
+			j++;
+		}
+		return values;
 	}
 
 	/**
