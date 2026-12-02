@@ -87,7 +87,16 @@ public class AP_1 extends HelperMethods
 	 */
 	public int scoresAverage(int[] scores)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int frontAvg = average(scores, 0, scores.length / 2);
+		int backAvg = average(scores, scores.length / 2, scores.length);
+		if(backAvg > frontAvg)
+		{
+			return backAvg;
+		}
+		else
+		{
+			return frontAvg;
+		}
 	}
 	private int average(int[] scores, int start, int end)
 	{
