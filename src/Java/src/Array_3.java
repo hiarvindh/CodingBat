@@ -102,7 +102,12 @@ public class Array_3 extends HelperMethods
 	 */
 	public boolean canBalance(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int i = 0;
+		while(i < nums.length && sum(nums, 0, i) != sum(nums, i, nums.length))
+		{
+			i++;
+		}
+		return i < nums.length;
 	}
 	private int sum(int[] nums, int start, int end)
 	{
