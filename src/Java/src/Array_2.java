@@ -556,7 +556,25 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean sameEnds(int[] nums, int len)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] arr1 = new int[len];
+		int[] arr2 = new int[len];
+		for(int i = 0; i < len; i++)
+		{
+			arr1[i] = nums[i];
+		}
+		int arr2Len = 0;
+		for(int i = nums.length - len; i < nums.length; i++)
+		{
+			arr2[arr2Len++] = nums[i];
+		}
+		for(int i = 0; i < len; i++)
+		{
+			if(arr1[i] != arr2[i])
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 
 	/**
