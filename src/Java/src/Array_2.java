@@ -651,7 +651,20 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] tenRun(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = nums.clone();
+		int temp = -1;
+		for(int i = 0; i < newArray.length; i++)
+		{
+			if(newArray[i] % 10 == 0)
+			{
+				temp = newArray[i];
+			}
+			else if(temp != -1)
+			{
+				newArray[i] = temp;
+			}
+		}
+		return newArray;
 	}
 
 	/**
