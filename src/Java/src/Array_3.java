@@ -104,6 +104,19 @@ public class Array_3 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private int sum(int[] nums, int start, int end)
+	{
+		if(start < 0 || end > nums.length)
+		{
+			throw new IllegalArgumentException("Indices out of bounds");
+		}
+		int sum = 0;
+		for(int i = start; i < end; i++)
+		{
+			sum += nums[i];
+		}
+		return sum;
+	}
 
 	/**
 	 * Given two arrays of ints sorted in increasing order, outer and inner, return true if all of the numbers in inner appear in outer. The best solution makes only a single "linear" pass of both arrays, taking advantage of the fact that both arrays are already in sorted order.
