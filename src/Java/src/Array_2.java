@@ -440,7 +440,21 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean modThree(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		for(int i = 0; i < nums.length - 2; i++)
+		{
+			if(nums[i] % 2 == 0)
+			{
+				if(nums[i + 1] % 2 == 0 && nums[i + 2] % 2 == 0)
+				{
+					return true;
+				}
+			}
+			else if(nums[i + 1] % 2 == 1 && nums[i + 2] % 2 == 1)
+			{
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
