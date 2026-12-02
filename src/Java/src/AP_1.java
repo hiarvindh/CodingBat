@@ -423,7 +423,20 @@ public class AP_1 extends HelperMethods
 	 */
 	public int sumHeights2(int[] heights, int start, int end)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int sum = 0;
+		for(int i = start; i < end; i++)
+		{
+			int diff = heights[i + 1] - heights[i];
+			if(diff > 0)
+			{
+				sum += 2 * diff;
+			}
+			else
+			{
+				sum -= diff;
+			}
+		}
+		return sum;
 	}
 
 	/**
