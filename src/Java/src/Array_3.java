@@ -177,7 +177,18 @@ public class Array_3 extends HelperMethods
 	 */
 	public int[] seriesUp(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int arrayLength = n * (n + 1) / 2;
+		int[] newArray = new int[arrayLength];
+		int currentLength = 0;
+		for(int i = 1; i <= n; i++)
+		{
+			for(int j = 1; j <= i; j++)
+			{
+				newArray[currentLength] = j;
+				currentLength++;
+			}
+		}
+		return newArray;
 	}
 
 	/**
