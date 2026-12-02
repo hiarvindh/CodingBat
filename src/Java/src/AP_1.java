@@ -275,7 +275,17 @@ public class AP_1 extends HelperMethods
 	 */
 	public int[] copyEndy(int[] nums, int count)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		List<Integer> list = new ArrayList<>();
+		int i = 0;
+		while(i < nums.length && list.size() < count)
+		{
+			if(isEndy(nums[i]))
+			{
+				list.add(nums[i]);
+			}
+			i++;
+		}
+		return toArray(list);
 	}
 	private boolean isEndy(int n)
 	{
