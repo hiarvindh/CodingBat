@@ -200,7 +200,20 @@ public class Array_3 extends HelperMethods
 	 */
 	public int maxMirror(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int best = 0;
+		for(int i = 0; i < nums.length; i++)
+		{
+			for(int j = nums.length - 1; j >= 0; j--)
+			{
+				int count = 0;
+				while(i + count < nums.length && j - count >= 0 && nums[i + count] == nums[j - count])
+				{
+					count++;
+				}
+				best = Math.max(best, count);
+			}
+		}
+		return best;
 	}
 
 	/**
@@ -212,7 +225,15 @@ public class Array_3 extends HelperMethods
 	 */
 	public int countClumps(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int count = 0;
+		for(int i = 1; i < nums.length; i++)
+		{
+			if(nums[i] == nums[i - 1] && (i == 1 || nums[i - 2] != nums[i - 1]))
+			{
+				count++;
+			}
+		}
+		return count;
 	}
 
 	/**
