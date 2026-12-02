@@ -67,7 +67,14 @@ public class AP_1 extends HelperMethods
 	 */
 	public boolean scoresClump(int[] scores)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		for(int i = 0; i < scores.length - 2; i++)
+		{
+			if(scores[i + 2] - scores[i] <= 2)
+			{
+				return true;
+			}
+		}
+		return false;
 	}
 
 	/**
