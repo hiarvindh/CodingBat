@@ -225,7 +225,15 @@ public class Array_3 extends HelperMethods
 	 */
 	public int countClumps(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int count = 0;
+		for(int i = 1; i < nums.length; i++)
+		{
+			if(nums[i] == nums[i - 1] && (i == 1 || nums[i - 2] != nums[i - 1]))
+			{
+				count++;
+			}
+		}
+		return count;
 	}
 
 	/**
