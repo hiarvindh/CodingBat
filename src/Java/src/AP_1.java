@@ -245,7 +245,16 @@ public class AP_1 extends HelperMethods
 	 */
 	public int[] copyEvens(int[] nums, int count)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		List<Integer> list = new ArrayList<>();
+		int i = 0;
+		while(list.size() < count)
+		{
+			if(nums[i] % 2 == 0)
+			{
+				list.add(nums[i]);
+			}
+		}
+		return toArray(list);
 	}
 	private int[] toArray(List<Integer> list)
 	{
