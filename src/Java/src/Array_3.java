@@ -132,7 +132,19 @@ public class Array_3 extends HelperMethods
 	 */
 	public boolean linearIn(int[] outer, int[] inner)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int i = 0;
+		for(int j = 0; j < inner.length; j++)
+		{
+			while(i < outer.length && outer[i] < inner[j])
+			{
+				i++;
+			}
+			if(i == outer.length || outer[i] != inner[j])
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 
 	/**
