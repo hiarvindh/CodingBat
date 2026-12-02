@@ -253,6 +253,7 @@ public class AP_1 extends HelperMethods
 			{
 				list.add(nums[i]);
 			}
+			i++;
 		}
 		return toArray(list);
 	}
