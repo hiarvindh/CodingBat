@@ -325,7 +325,23 @@ public class AP_1 extends HelperMethods
 	 */
 	public int scoreUp(String[] key, String[] answers)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int score = 0;
+		for(int i = 0; i < key.length; i++)
+		{
+			if(answers[i].equals("?"))
+			{
+				score += 0;
+			}
+			else if(!(answers[i].equals(key[i])))
+			{
+				score -= 1;
+			}
+			else
+			{
+				score += 4;
+			}
+		}
+		return score;
 	}
 
 	/**
