@@ -493,7 +493,36 @@ public class AP_1 extends HelperMethods
 	 */
 	public String[] mergeTwo(String[] a, String[] b, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		List<String> list = new ArrayList<>();
+		int i = 0;
+		int j = 0;
+		while (list.size() < n)
+		{
+			String next;
+			int cmp = a[i].compareTo(b[j]);
+			if (cmp < 0)
+			{
+				next = a[i];
+				i++;
+			}
+			else if (cmp > 0)
+			{
+				next = b[j];
+				j++;
+			}
+			else
+			{
+				next = a[i];
+				i++;
+				j++;
+			}
+
+			if (list.isEmpty() || !list.get(list.size() - 1).equals(next))
+			{
+				list.add(next);
+			}
+		}
+		return toStringArray(list);
 	}
 
 	/**
