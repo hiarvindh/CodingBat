@@ -773,7 +773,17 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] withoutTen(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = new int[nums.length];
+		int currentSize = 0;
+		for(int num : nums)
+		{
+			if(num != 10)
+			{
+				newArray[currentSize] = num;
+				currentSize++;
+			}
+		}
+		return newArray;
 	}
 
 	/**
