@@ -156,7 +156,16 @@ public class Array_3 extends HelperMethods
 	 */
 	public int[] squareUp(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] result = new int[n * n];
+		for(int k = 0; k < n; k++)
+		{
+			int base = k * n;
+			for(int j = 0; j <= k; j++)
+			{
+				result[base + n - 1 - j] = j + 1;
+			}
+		}
+		return result;
 	}
 
 	/**
