@@ -216,7 +216,17 @@ public class AP_1 extends HelperMethods
 		}
 		return 1 + length(n / 10);
 	}
-
+	private int[] splitInt(int n)
+	{
+		int len = length(n);
+		int[] values = new int[len];
+		for(int i = 0; i < len; i++)
+		{
+			values[i] = n % 10;
+			n /= 10;
+		}
+		return values;
+	}
 
 	/**
 	 * Given an array of positive ints, return a new array of length "count" containing the first even numbers from the original array. The original array will contain at least "count" even numbers.
