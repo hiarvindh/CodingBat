@@ -382,7 +382,7 @@ public class AP_1 extends HelperMethods
 	 */
 	public int scoresSpecial(int[] a, int[] b)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return findSpecial(a) + findSpecial(b);
 	}
 	private int findSpecial(int[] a)
 	{
