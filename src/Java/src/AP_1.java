@@ -468,7 +468,20 @@ public class AP_1 extends HelperMethods
 	 */
 	public int userCompare(String aName, int aId, String bName, int bId)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int nameResult = aName.compareTo(bName);
+		if(nameResult != 0)
+		{
+			return nameResult < 0 ? -1 : 1;
+		}
+		if(aId < bId)
+		{
+			return -1;
+		}
+		if(aId > bId)
+		{
+			return 1;
+		}
+		return 0;
 	}
 
 	/**
