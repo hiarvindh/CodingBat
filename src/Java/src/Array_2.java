@@ -676,7 +676,21 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] pre4(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int locateFour = 0;
+		while(locateFour < nums.length && nums[locateFour] != 4)
+		{
+			locateFour++;
+		}
+		if(locateFour == nums.length)
+		{
+			return nums;
+		}
+		int[] newArray = new int[locateFour];
+		for(int i = 0; i < locateFour; i++)
+		{
+			newArray[i] = nums[i];
+		}
+		return newArray;
 	}
 
 	/**
