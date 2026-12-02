@@ -353,7 +353,15 @@ public class AP_1 extends HelperMethods
 	 */
 	public String[] wordsWithout(String[] words, String target)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		List<String> list = new ArrayList<>();
+		for(String word : words)
+		{
+			if(!(word.equals(target)))
+			{
+				list.add(word);
+			}
+		}
+		return toStringArray(list);
 	}
 
 	/**
