@@ -466,7 +466,39 @@ public class Array_2 extends HelperMethods
 	 */
 	public boolean haveThree(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums.length < 5)
+		{
+			return false;
+		}
+		int count = 0;
+		if(nums[0] == 3)
+		{
+			if(nums[1] == 3)
+			{
+				return false;
+			}
+			count++;
+		}
+		for(int i = 1; i < nums.length - 1; i++)
+		{
+			if(nums[i] == 3)
+			{
+				if(nums[i - 1] == 3 || nums[i + 1] == 3)
+				{
+					return false;
+				}
+				count++;
+			}
+		}
+		if(nums[nums.length - 1] == 3)
+		{
+			if(nums[nums.length - 2] == 3)
+			{
+				return false;
+			}
+			count++;
+		}
+		return count == 3;
 	}
 
 	/**
