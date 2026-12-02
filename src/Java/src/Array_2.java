@@ -745,7 +745,23 @@ public class Array_2 extends HelperMethods
 	 */
 	public int[] zeroFront(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		int[] newArray = new int[nums.length];
+		int current = 0;
+		for(int num : nums)
+		{
+			if(num == 0)
+			{
+				current++; // Advance past the slots to fill with 0, because they're already initialized with 0.
+			}
+		}
+		for(int num : nums)
+		{
+			if(num != 0)
+			{
+				newArray[current++] = num;
+			}
+		}
+		return newArray;
 	}
 
 	/**
