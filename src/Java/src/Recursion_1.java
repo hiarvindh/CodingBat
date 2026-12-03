@@ -264,7 +264,22 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int countHi(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new NullPointerException("You MUST provide a non-null string");
+		}
+		else if(str.length() < 2)
+		{
+			return 0;
+		}
+		else if(str.startsWith("hi"))
+		{
+			return 1 + countHi(str.substring(2));
+		}
+		else
+		{
+			return countHi(str.substring(1));
+		}
 	}
 
 	/**
