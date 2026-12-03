@@ -743,7 +743,26 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int strCount(String str, String sub)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null || sub == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string for both {str} AND {sub}");
+		}
+		else if(sub.isEmpty())
+		{
+			throw new IllegalArgumentException("You MUST provide a non-empty string for {sub}");
+		}
+		else if(str.length() < sub.length())
+		{
+			return 0;
+		}
+		else if(str.startsWith(sub))
+		{
+			return 1 + strCount(str.substring(sub.length()), sub);
+		}
+		else
+		{
+			return strCount(str.substring(1), sub);
+		}
 	}
 
 	/**
