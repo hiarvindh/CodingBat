@@ -182,7 +182,16 @@ public class Recursion_2 extends HelperMethods
 	 */
 	public boolean splitOdd10(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return splitOdd10Helper(nums, 0, 0, 0);
+	}
+	private boolean splitOdd10Helper(int[] nums, int index, int sumA, int sumB)
+	{
+		if(index == nums.length)
+		{
+			return sumA % 10 == 0 && sumB % 2 == 1;
+		}
+		return splitOdd10Helper(nums, index + 1, sumA + nums[index], sumB)
+			|| splitOdd10Helper(nums, index + 1, sumA, sumB + nums[index]);
 	}
 
 	/**
