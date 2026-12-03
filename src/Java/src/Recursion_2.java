@@ -17,10 +17,21 @@ public class Recursion_2 extends HelperMethods
 	 * groupSum(0, [2, 4, 8], 14) → true
 	 * groupSum(0, [2, 4, 8], 9) → false
 	 */
-	public boolean groupSum(int start, int[] nums, int target)
-	{
-		throw new UnsupportedOperationException("Not supported yet.");
-	}
+	 public boolean groupSum(int start, int[] nums, int target)
+	 {
+		 if(start < 0)
+		 {
+			 throw new IllegalArgumentException("You MUST provide a non-negative start");
+		 }
+		 else if(start >= nums.length)
+		 {
+			 return target == 0;
+		 }
+		 else
+		 {
+			 return groupSum(start + 1, nums, target - nums[start]) || groupSum(start + 1, nums, target);
+		 }
+	 }
 
 	/**
 	 * Given an array of ints, is it possible to choose a group of some of the ints, beginning at the start index, such that the group sums to the given target? However, with the additional constraint that all 6's must be chosen. (No loops needed.)
