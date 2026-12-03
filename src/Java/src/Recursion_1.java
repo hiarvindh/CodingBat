@@ -322,6 +322,10 @@ public class Recursion_1 extends HelperMethods
 		{
 			throw new NullPointerException("You MUST provide a non-null string");
 		}
+		else if(str.length() < 2)
+		{
+			return "";
+		}
 		else if(str.startsWith("pi"))
 		{
 			return "3.14" + changePi(str.substring(2));
