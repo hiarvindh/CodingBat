@@ -774,7 +774,30 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public boolean strCopies(String str, String sub, int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null || sub == null || sub.isEmpty())
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string for str and a non-null, non-empty string for sub");
+		}
+		else if(n < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative n");
+		}
+		else if(n == 0)
+		{
+			return true;
+		}
+		else if(str.length() < sub.length())
+		{
+			return false;
+		}
+		else if(str.startsWith(sub))
+		{
+			return strCopies(str.substring(1), sub, n - 1);
+		}
+		else
+		{
+			return strCopies(str.substring(1), sub, n);
+		}
 	}
 
 	/**
