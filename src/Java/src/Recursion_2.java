@@ -203,7 +203,7 @@ public class Recursion_2 extends HelperMethods
 	 */
 	public boolean split53(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return split53Helper(nums, 0, 0, 0);
 	}
 	private boolean split53Helper(int[] nums, int index, int sumA, int sumB)
 	{
