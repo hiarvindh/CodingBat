@@ -324,7 +324,7 @@ public class Recursion_1 extends HelperMethods
 		}
 		else if(str.length() < 2)
 		{
-			return "";
+			return str;
 		}
 		else if(str.startsWith("pi"))
 		{
