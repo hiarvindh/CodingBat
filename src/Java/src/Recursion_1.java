@@ -364,7 +364,26 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public boolean array6(int[] nums, int index)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null array");
+		}
+		else if(index < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative integer");
+		}
+		else if(index >= nums.length)
+		{
+			return false;
+		}
+		else if(nums[index] == 6)
+		{
+			return true;
+		}
+		else
+		{
+			return array6(nums, index + 1);
+		}
 	}
 
 	/**
