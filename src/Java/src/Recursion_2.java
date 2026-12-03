@@ -118,7 +118,18 @@ public class Recursion_2 extends HelperMethods
 	 */
 	public boolean groupSumClump(int start, int[] nums, int target)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(start >= nums.length)
+		{
+			return target == 0;
+		}
+		int end = start;
+		while(end < nums.length && nums[end] == nums[start])
+		{
+			end++;
+		}
+		int clumpSum = (end - start) * nums[start];
+		return groupSumClump(end, nums, target - clumpSum)
+			|| groupSumClump(end, nums, target);
 	}
 
 	/**
