@@ -65,7 +65,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int fibonacci(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n < 0)
+		{
+			throw new IllegalArgumentException("Provide a non-negative integer");
+		}
+		else if(n <= 1)
+		{
+			return n;
+		}
+		else
+		{
+			return fibonacci(n - 1) + fibonacci(n - 2);
+		}
 	}
 
 	/**
