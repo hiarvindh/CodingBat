@@ -157,7 +157,22 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int count7(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative integer");
+		}
+		else if(n == 0)
+		{
+			return 0;
+		}
+		else if(n % 10 == 7)
+		{
+			return 1 + count7(n / 10);
+		}
+		else
+		{
+			return count7(n / 10);
+		}
 	}
 
 	/**
