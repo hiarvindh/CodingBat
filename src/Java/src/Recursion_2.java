@@ -143,6 +143,35 @@ public class Recursion_2 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private boolean splitArray(int[] nums, int index)
+	{
+		if(index < 0)
+		{
+			throw new IllegalArgumentException("Invalid index");
+		}
+		if(index == nums.length)
+		{
+			return false;
+		}
+		int sumLeft = 0;
+		int sumRight = 0;
+		for(int i = 0; i < index; i++)
+		{
+			sumLeft += nums[i];
+		}
+		for(int i = index; i < nums.length; i++)
+		{
+			sumRight += nums[i];
+		}
+		if(sumLeft == sumRight)
+		{
+			return true;
+		}
+		else
+		{
+			return splitArray(nums, index + 1);
+		}
+	}
 
 	/**
 	 * Given an array of ints, is it possible to divide the ints into two groups, so that the sum of one group is a multiple of 10, and the sum of the other group is odd. Every int must be in one group or the other. Write a recursive helper method that takes whatever arguments you like, and make the initial call to your recursive helper from splitOdd10(). (No loops needed.)
