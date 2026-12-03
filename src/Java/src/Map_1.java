@@ -1,4 +1,5 @@
 
+import java.util.HashMap;
 import java.util.Map;
 
 /**
@@ -39,7 +40,13 @@ public class Map_1 extends HelperMethods
 	 */
 	public Map<String, String> mapShare(Map<String, String> map)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, String> result = new HashMap<String, String>(map);
+		if(result.containsKey("a"))
+		{
+			result.put("b", map.get("a"));
+		}
+		result.remove("c");
+		return result;
 	}
 
 	/**
