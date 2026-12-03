@@ -19,7 +19,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int factorial(int n)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(n < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative integer");
+		}
+		else if(n == 0)
+		{
+			return 1;
+		}
+		else
+		{
+			return n * factorial(n-1);
+		}
 	}
 
 	/**
