@@ -619,7 +619,22 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public String stringClean(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string");
+		}
+		else if(str.length() <= 1)
+		{
+			return str;
+		}
+		else if(str.charAt(0) == str.charAt(1))
+		{
+			return stringClean(str.substring(1));
+		}
+		else
+		{
+			return str.substring(0, 1) + stringClean(str.substring(1));
+		}
 	}
 
 	/**
