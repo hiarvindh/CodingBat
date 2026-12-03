@@ -111,7 +111,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int triangle(int rows)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(rows < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative integer");
+		}
+		else if(rows == 0)
+		{
+			return 0;
+		}
+		else
+		{
+			return rows + triangle(rows - 1);
+		}
 	}
 
 	/**
