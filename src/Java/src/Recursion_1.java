@@ -241,7 +241,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int countX(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return 0;
+		}
+		else if(str.startsWith("x"))
+		{
+			return countX(str.substring(1));
+		}
+		else
+		{
+			return 1 + countX(str.substring(1));
+		}
 	}
 
 	/**
