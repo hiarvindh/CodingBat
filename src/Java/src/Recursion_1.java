@@ -565,7 +565,22 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int countAbc(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string");
+		}
+		else if(str.length() <= 2)
+		{
+			return 0;
+		}
+		else if(str.startsWith("abc") || str.startsWith("aba"))
+		{
+			return 1 + countAbc(str.substring(1));
+		}
+		else
+		{
+			return countAbc(str.substring(1));
+		}
 	}
 
 	/**
