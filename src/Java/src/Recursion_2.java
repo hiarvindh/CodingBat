@@ -205,6 +205,27 @@ public class Recursion_2 extends HelperMethods
 	{
 		throw new UnsupportedOperationException("Not supported yet.");
 	}
+	private boolean split53Helper(int[] nums, int index, int sumA, int sumB)
+	{
+		if(index == nums.length)
+		{
+			return sumA == sumB;
+		}
+		int v = nums[index];
+		if(v % 5 == 0)
+		{
+			return split53Helper(nums, index + 1, sumA + v, sumB);
+		}
+		else if(v % 3 == 0)
+		{
+			return split53Helper(nums, index + 1, sumA, sumB + v);
+		}
+		else
+		{
+			return split53Helper(nums, index + 1, sumA + v, sumB)
+				|| split53Helper(nums, index + 1, sumA, sumB + v);
+		}
+	}
 
 	/**
 	 * @param args an array of command-line arguments passed to the program
