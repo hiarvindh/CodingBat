@@ -141,7 +141,7 @@ public class Recursion_2 extends HelperMethods
 	 */
 	public boolean splitArray(int[] nums)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		return splitArray(nums, 0);
 	}
 	private boolean splitArray(int[] nums, int index)
 	{
