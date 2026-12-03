@@ -395,7 +395,26 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int array11(int[] nums, int index)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(nums == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null array");
+		}
+		else if(index < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative index");
+		}
+		else if(index >= nums.length)
+		{
+			return 0;
+		}
+		else if(nums[index] == 11)
+		{
+			return 1 + array11(nums, index + 1);
+		}
+		else
+		{
+			return array11(nums, index + 1);
+		}
 	}
 
 	/**
