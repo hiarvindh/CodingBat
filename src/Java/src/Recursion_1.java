@@ -291,7 +291,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public String changeXY(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str.isEmpty())
+		{
+			return "";
+		}
+		else if(str.charAt(0) == 'x')
+		{
+			return "y" + changeXY(str.substring(1));
+		}
+		else
+		{
+			return str.substring(0, 1) + changeXY(str.substring(1));
+		}
 	}
 
 	/**
