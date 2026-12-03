@@ -833,6 +833,10 @@ public class Recursion_1 extends HelperMethods
 		{
 			return strDist(str.substring(1), sub);
 		}
+		else if(str.length() == sub.length())
+		{
+			return 0;
+		}
 		else
 		{
 			return strDist(str.substring(1, str.length() - 1), sub);
