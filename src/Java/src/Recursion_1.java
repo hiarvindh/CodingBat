@@ -712,7 +712,26 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public boolean nestParen(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string");
+		}
+		else if(str.isEmpty())
+		{
+			return true;
+		}
+		else if(str.length() == 1)
+		{
+			return false;
+		}
+		else if(str.startsWith("(") && str.endsWith(")"))
+		{
+			return nestParen(str.substring(1, str.length() - 1));
+		}
+		else
+		{
+			return false;
+		}
 	}
 
 	/**
