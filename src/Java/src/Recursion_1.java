@@ -677,7 +677,30 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public String parenBit(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-null string");
+		}
+		else if(str.length() < 2)
+		{
+			return "";
+		}
+		else if(str.startsWith("(") && str.endsWith(")"))
+		{
+			return str;
+		}
+		else if(str.startsWith("("))
+		{
+			return parenBit(str.substring(0, str.length() - 1));
+		}
+		else if(str.endsWith(")"))
+		{
+			return parenBit(str.substring(1));
+		}
+		else
+		{
+			return parenBit(str.substring(1, str.length() - 1));
+		}
 	}
 
 	/**
