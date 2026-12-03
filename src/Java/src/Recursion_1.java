@@ -42,7 +42,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int bunnyEars(int bunnies)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(bunnies < 0)
+		{
+			throw new IllegalArgumentException("You MUST provide a non-negative integer");
+		}
+		else if(bunnies == 0)
+		{
+			return 0;
+		}
+		else
+		{
+			return 2 + bunnyEars(bunnies - 1);
+		}
 	}
 
 	/**
