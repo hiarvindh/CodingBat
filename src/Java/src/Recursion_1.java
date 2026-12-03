@@ -318,7 +318,18 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public String changePi(String str)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null)
+		{
+			throw new NullPointerException("You MUST provide a non-null string");
+		}
+		else if(str.startsWith("pi"))
+		{
+			return "3.14" + changePi(str.substring(2));
+		}
+		else
+		{
+			return str.substring(0, 1) + changePi(str.substring(1));
+		}
 	}
 
 	/**
