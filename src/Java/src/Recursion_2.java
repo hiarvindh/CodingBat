@@ -90,7 +90,23 @@ public class Recursion_2 extends HelperMethods
 	 */
 	public boolean groupSum5(int start, int[] nums, int target)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(start >= nums.length)
+		{
+			return target == 0;
+		}
+		else if(nums[start] % 5 == 0)
+		{
+			return groupSum5(start + 1, nums, target - nums[start]);
+		}
+		else if(nums[start] == 1 && start > 0 && nums[start - 1] % 5 == 0)
+		{
+			return groupSum5(start + 1, nums, target);
+		}
+		else
+		{
+			return groupSum5(start + 1, nums, target - nums[start])
+				|| groupSum5(start + 1, nums, target);
+		}
 	}
 
 	/**
