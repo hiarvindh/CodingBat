@@ -291,7 +291,11 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public String changeXY(String str)
 	{
-		if(str.isEmpty())
+		if(str == null)
+		{
+			throw new NullPointerException("You MUST provide a non-null string");
+		}
+		else if(str.isEmpty())
 		{
 			return "";
 		}
