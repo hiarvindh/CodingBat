@@ -809,7 +809,34 @@ public class Recursion_1 extends HelperMethods
 	 */
 	public int strDist(String str, String sub)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		if(str == null || sub == null)
+		{
+			throw new IllegalArgumentException("You MUST provide non-null strings for str and sub");
+		}
+		else if(sub.isEmpty())
+		{
+			throw new IllegalArgumentException("sub must be non-empty");
+		}
+		else if(str.length() < sub.length())
+		{
+			return 0;
+		}
+		else if(str.startsWith(sub) && str.endsWith(sub))
+		{
+			return str.length();
+		}
+		else if(str.startsWith(sub))
+		{
+			return strDist(str.substring(0, str.length() - 1), sub);
+		}
+		else if(str.endsWith(sub))
+		{
+			return strDist(str.substring(1), sub);
+		}
+		else
+		{
+			return strDist(str.substring(1, str.length() - 1), sub);
+		}
 	}
 
 	/**
