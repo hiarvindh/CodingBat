@@ -127,7 +127,27 @@ public class Map_2 extends HelperMethods
 	 */
 	public String wordAppend(String[] strings)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, Integer> map = new HashMap<>();
+		String result = "";
+		for(int i = 0; i < strings.length; i++)
+		{
+			String key = strings[i];
+			if(map.containsKey(key))
+			{
+				int val = map.get(key);
+				val++;
+				if(val % 2 == 0)
+				{
+					result += key;
+				}
+				map.put(key, val);
+			}
+			else
+			{
+				map.put(key, 1);
+			}
+		}
+		return result;
 	}
 
 	/**
