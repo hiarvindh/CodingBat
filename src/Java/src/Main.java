@@ -13,6 +13,15 @@ public class Main
 	}
 
 	/**
+	 * @code This method informs the user the end of the official Java implementations.
+	 */
+	private static void goodBye()
+	{
+		System.out.println("\n\nAnd that concludes Codingbat's Java Method Implementations!");
+		System.out.println("I hope you enjoyed!");
+	}
+
+	/**
 	 * @param args an array of command-line arguments passed to the program
 	 */
 	public static void main(String[] args)
@@ -52,5 +61,6 @@ public class Main
 		map2.main(args);
 		functional1.main(args);
 		functional2.main(args);
+		goodBye();
 	}
 }
