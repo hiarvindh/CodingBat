@@ -41,7 +41,7 @@ public class Map_1 extends HelperMethods
 	 */
 	public Map<String, String> mapShare(Map<String, String> map)
 	{
-		Map<String, String> result = new HashMap<String, String>(map);
+		Map<String, String> result = new HashMap<>(map);
 		if(result.containsKey("a"))
 		{
 			result.put("b", map.get("a"));
