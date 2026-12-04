@@ -159,7 +159,23 @@ public class Map_2 extends HelperMethods
 	 */
 	public Map<String, Boolean> wordMultiple(String[] strings)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, Integer> counts = new HashMap<>();
+		Map<String, Boolean> result = new HashMap<>();
+		for(String key : strings)
+		{
+			if(counts.containsKey(key))
+			{
+				int val = counts.get(key);
+				val++;
+				counts.put(key, val);
+			}
+			else
+			{
+				counts.put(key, 1);
+			}
+			result.put(key, counts.get(key) >= 2);
+		}
+		return result;
 	}
 
 	/**
