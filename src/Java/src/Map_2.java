@@ -101,7 +101,21 @@ public class Map_2 extends HelperMethods
 	 */
 	public Map<String, String> firstChar(String[] strings)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, String> map = new HashMap<>();
+		for(String string : strings)
+		{
+			String key = String.valueOf(string.charAt(0));
+			if(map.containsKey(key))
+			{
+				String val = map.get(key) + string;
+				map.put(key, val);
+			}
+			else
+			{
+				map.put(key, string);
+			}
+		}
+		return map;
 	}
 
 	/**
