@@ -179,7 +179,26 @@ public class Map_1 extends HelperMethods
 	 */
 	public Map<String, String> mapAB4(Map<String, String> map)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, String> result = new HashMap<>(map);
+		if(result.containsKey("a") && result.containsKey("b"))
+		{
+			String a = result.get("a");
+			String b = result.get("b");
+			if(a.length() > b.length())
+			{
+				result.put("c", a);
+			}
+			else if(b.length() > a.length())
+			{
+				result.put("c", b);
+			}
+			else
+			{
+				result.put("a", "");
+				result.put("b", "");
+			}
+		}
+		return result;
 	}
 
 	/**
