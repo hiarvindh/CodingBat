@@ -77,7 +77,13 @@ public class Map_1 extends HelperMethods
 	 */
 	public Map<String, String> topping1(Map<String, String> map)
 	{
-		throw new UnsupportedOperationException("Not supported yet.");
+		Map<String, String> result = new HashMap<>(map);
+		if (map.containsKey("ice cream"))
+		{
+			result.put("ice cream", "cherry");
+		}
+		result.put("bread", "butter");
+		return result;
 	}
 
 	/**
