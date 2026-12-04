@@ -23,12 +23,13 @@ public class Map_1 extends HelperMethods
 	 */
 	public Map<String, String> mapBully(Map<String, String> map)
 	{
-		if(map.containsKey("a"))
+		Map<String, String> result = new HashMap<>(map);
+		if(result.containsKey("a"))
 		{
-			map.put("b", map.get("a"));
-			map.put("a", "");
+			result.put("b", result.get("a"));
+			result.put("a", "");
 		}
-		return map;
+		return result;
 	}
 
 	/**
