@@ -1,6 +1,10 @@
 
+def welcome():
+    print("Warmup-1 Methods\n")
+    print("----------------\n")
+
 def main():
-    pass
+    welcome()
 
 if __name__ == "__main__":
     main()
