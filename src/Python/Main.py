@@ -1,6 +1,12 @@
 import Warmup_1, Warmup_2, String_1, String_2, List_1, List_2, Logic_1, Logic_2
 
+def welcome():
+    print("Welcome to CodingBat Python Solutions!\n")
+    print("This program runs the main functions of all the modules.\n")
+    print("Please ensure that you have the required modules in the same directory.\n")
+
 def main():
+    welcome()
     Warmup_1.main()
     Warmup_2.main()
     String_1.main()
