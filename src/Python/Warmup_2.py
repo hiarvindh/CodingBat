@@ -7,6 +7,7 @@ def welcome():
 
 def main():
     welcome()
+    reset_call_count()
 
 if __name__ == "__main__":
     main()
