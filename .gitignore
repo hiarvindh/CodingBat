@@ -19,3 +19,4 @@ src/Java/.idea/workspace.xml
 /src/Java/.idea
 *.xml
 *.class
+*.pyc
