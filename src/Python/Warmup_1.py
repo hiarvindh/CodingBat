@@ -138,7 +138,9 @@ front3('Chocolate') → 'ChoChoCho'
 front3('abc') → 'abcabcabc'
 '''
 def front3(str: str) -> str:
-    raise NotImplementedError("front3() is not implemented yet.")
+    if len(str) > 3:
+        str = str[:3]
+    return str + str + str
 
 def main():
     welcome()
