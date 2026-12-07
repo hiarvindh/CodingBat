@@ -2,7 +2,7 @@
 from HelperMethods import *
 
 def welcome():
-    print("Warmup-1 Methods\n")
+    print("Warmup-1 Methods")
     print("----------------\n")
     
 '''
