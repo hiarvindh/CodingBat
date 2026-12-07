@@ -13,7 +13,12 @@ string_times('Hi', 3) → 'HiHiHi'
 string_times('Hi', 1) → 'Hi'
 '''
 def string_times(str: str, n: int) -> str:
-    raise NotImplementedError("string_times() is not implemented yet.")
+    if n < 0:
+        raise ValueError("n must not be negative")
+    elif n == 0:
+        return ""
+    else:
+        return str + string_times(str, n - 1)
 
 '''
 Given a string and a non-negative int n, we'll say that the front of the string is the first 3 chars, or whatever is there if the string is less than length 3. Return n copies of the front;
