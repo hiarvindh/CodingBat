@@ -134,7 +134,6 @@ def main():
     print(f"sleep_in(False, True) -> {sleep_in(False, True)}")
     print(f"sleep_in(True, True) -> {sleep_in(True, True)}")
     print_method("monkey_trouble")
-    print_method("monkey_trouble")
     print(f"monkey_trouble(True, True) -> {monkey_trouble(True, True)}")
     print(f"monkey_trouble(False, False) -> {monkey_trouble(False, False)}")
     print(f"monkey_trouble(True, False) -> {monkey_trouble(True, False)}")
