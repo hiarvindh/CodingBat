@@ -2,7 +2,7 @@
 from HelperMethods import *
 
 def main():
-    pass
+    reset_call_count()
 
 if __name__ == "__main__":
     main()
