@@ -28,7 +28,15 @@ front_times('Chocolate', 3) → 'ChoChoCho'
 front_times('Abc', 3) → 'AbcAbcAbc'
 '''
 def front_times(str: str, n: int) -> str:
-    raise NotImplementedError("front_times() is not implemented yet.")
+    if n < 0:
+        raise ValueError("n must not be negative")
+    elif n == 0:
+        return ""
+    
+    if len(str) > 3:
+        str = str[:3]
+    
+    return str + front_times(str, n - 1)
 
 '''
 Given a string, return a new string made of every other char starting with the first, so "Hello" yields "Hlo".
