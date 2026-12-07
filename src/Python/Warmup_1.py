@@ -79,7 +79,7 @@ near_hundred(90) → True
 near_hundred(89) → False
 '''
 def near_hundred(n: int) -> bool:
-    raise NotImplementedError("near_hundred() is not implemented yet.")
+    return abs(100 - n) <= 10 or abs(200 - n) <= 10
 
 '''
 Given 2 int values, return True if one is negative and one is positive. Except if the parameter "negative" is True, then return True only if both are negative.
