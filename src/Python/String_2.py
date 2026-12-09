@@ -13,7 +13,10 @@ double_char('AAbb') → 'AAAAbbbb'
 double_char('Hi-There') → 'HHii--TThheerree'
 '''
 def double_char(str: str) -> str:
-    raise NotImplementedError("double_char() is not implemented yet.")
+    if len(str) == 0:
+        return ""
+    else:
+        return str[:1] + str[:1] + double_char(str[1:])
 
 ''' 
 Return the number of times that the string "hi" appears anywhere in the given string.
