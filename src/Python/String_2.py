@@ -26,7 +26,12 @@ count_hi('ABChi hi') → 2
 count_hi('hihi') → 2
 '''
 def count_hi(str: str) -> int:
-    raise NotImplementedError("count_hi() is not implemented yet.")
+    if len(str) < 2:
+        return 0
+    elif str[:2] == "hi":
+        return 1 + count_hi(str[2:])
+    else:
+        return count_hi(str[1:])
 
 ''' 
 Return True if the string "cat" and "dog" appear the same number of times in the given string.
