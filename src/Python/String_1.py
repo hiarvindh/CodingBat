@@ -78,7 +78,9 @@ first_half('HelloThere') → 'Hello'
 first_half('abcdef') → 'abc'
 '''
 def first_half(str: str) -> str:
-    raise NotImplementedError("first_half() is not implemented yet.")
+    if len(str) == 0:
+        return ""
+    return str[:len(str) // 2]
 
 '''
 Given a string, return a version without the first and last char, so "Hello" yields "ell". The string length will be at least 2.
