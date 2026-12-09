@@ -41,7 +41,13 @@ cat_dog('catcat') → False
 cat_dog('1cat1cadodog') → True
 '''
 def cat_dog(str: str) -> bool:
-    raise NotImplementedError("cat_dog() is not implemented yet.")
+    cats, dogs = 0, 0
+    for i in range(0, len(str) - 2):
+        if str[i: i + 3] == "cat":
+            cats += 1
+        if str[i: i + 3] == "dog":
+            dogs += 1
+    return cats == dogs
 
 ''' 
 Return the number of times that the string "code" appears anywhere in the given string, except we'll accept any letter for the 'd', so "cope" and "cooe" count.
