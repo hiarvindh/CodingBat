@@ -134,7 +134,12 @@ string_match('abc', 'abc') → 2
 string_match('abc', 'axc') → 0
 '''
 def string_match(a: str, b: str) -> int:
-    raise NotImplementedError("string_match() is not implemented yet.")
+    if (len(a) < 2) or (len(b) < 2):
+        return 0
+    elif a[:2] == b[:2]:
+        return 1 + string_match(a[1:], b[1:])
+    else:
+        return string_match(a[1:], b[1:])
 
 def main():
     welcome()
