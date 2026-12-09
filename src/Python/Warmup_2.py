@@ -72,7 +72,14 @@ last2('xaxxaxaxx') → 1
 last2('axxxaaxx') → 2
 '''
 def last2(str: str) -> int:
-    raise NotImplementedError("last2() is not implemented yet.")
+    if len(str) <= 2:
+        return 0
+    ending = str[len(str) - 2:]
+    count = 0
+    for i in range(0, len(str) - 2):
+        if str[i:i + 2] == ending:
+            count += 1
+    return count
 
 '''
 Given an array of ints, return the number of 9's in the array.
