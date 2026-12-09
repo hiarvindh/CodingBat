@@ -46,7 +46,10 @@ string_bits('Hi') → 'H'
 string_bits('Heeololeo') → 'Hello'
 '''
 def string_bits(str: str) -> str:
-    raise NotImplementedError("string_bits() is not implemented yet.")
+    if len(str) <= 1:
+        return str
+    else:
+        return str[0] + string_bits(str[2:])
 
 '''
 Given a non-empty string like "Code" return a string like "CCoCodCode".
