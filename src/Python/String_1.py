@@ -103,7 +103,10 @@ combo_string('hi', 'Hello') → 'hiHellohi'
 combo_string('aaa', 'b') → 'baaab'
 '''
 def combo_string(a: str, b: str) -> str:
-    raise NotImplementedError("combo_string() is not implemented yet.")
+    if len(a) < len(b):
+        return a + b + a
+    else:
+        return b + a + b
 
 '''
 Given 2 strings, return their concatenation, except omit the first char of each. The strings will be at least length 1.
