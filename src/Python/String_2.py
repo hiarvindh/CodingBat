@@ -82,7 +82,14 @@ xyz_there('abc.xyz') → False
 xyz_there('xyz.abc') → True
 '''
 def xyz_there(str: str) -> bool:
-    raise NotImplementedError("xyz_there() is not implemented yet.")
+    if len(str) < 3:
+        return False
+    elif len(str) >= 4 and str[:4] == ".xyz":
+        return xyz_there(str[4:])
+    elif str[:3] == "xyz":
+        return True
+    else:
+        return xyz_there(str[1:])
 
 def main():
     reset_call_count()
