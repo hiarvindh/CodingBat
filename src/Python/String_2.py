@@ -57,7 +57,12 @@ count_code('codexxcode') → 2
 count_code('cozexxcope') → 2
 '''
 def count_code(str: str) -> int:
-    raise NotImplementedError("count_code() is not implemented yet.")
+    if len(str) <= 3:
+        return 0
+    elif str[:2] == "co" and str[3] == 'e':
+        return 1 + count_code(str[1:])
+    else:
+        return count_code(str[1:])
 
 '''  
 Given two strings, return True if either of the strings appears at the very end of the other string, ignoring upper/lower case differences (in other words, the computation should not be "case sensitive"). Note: s.lower() returns the lowercase version of a string.
