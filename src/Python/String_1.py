@@ -126,7 +126,10 @@ left2('java') → 'vaja'
 left2('Hi') → 'Hi'
 '''
 def left2(str: str) -> str:
-    raise NotImplementedError("left2() is not implemented yet.")
+    if len(str) <= 2:
+        return str
+    else:
+        return str[2:] + str[:2]
 
 def main():
     welcome()
