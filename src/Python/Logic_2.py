@@ -104,7 +104,12 @@ make_chocolate(4, 1, 10) → -1
 make_chocolate(4, 1, 7) → 2
 '''
 def make_chocolate(small: int, big: int, goal: int) -> int:
-    raise NotImplementedError("make_chocolate() is not yet implemented.")
+    big_used = min(big, goal // 5)
+    remaining = goal - 5 * big_used
+    if remaining <= small:
+        return remaining
+    else:
+        return -1
 
 def main():
     reset_call_count()
