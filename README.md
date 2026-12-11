@@ -25,6 +25,7 @@ src/
         └── ...
 ```
 
+
 ## Access files
 
 Each language has one entry-point file that you run to see the solutions in action:
@@ -33,7 +34,6 @@ Each language has one entry-point file that you run to see the solutions in acti
 - **Java:** `src/Java/src/Main.java`
 
 The solution files only define functions and classes. The entry points call them and print the results, so start there rather than running the individual solution files.
-
 
 
 ## Running the Python solutions
@@ -46,6 +46,7 @@ python src/Python/main.py
 
 Python 3.9 or later is required, because the solutions use `list[int]` type hints.
 
+
 ## Running the Java solutions
 
 From the repository root:
@@ -55,6 +56,7 @@ cd src/Java/src
 javac Main.java
 java Main
 ```
+
 
 ## Notes
 
