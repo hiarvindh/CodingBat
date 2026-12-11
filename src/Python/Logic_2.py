@@ -75,7 +75,7 @@ round_sum(12, 13, 14) → 30
 round_sum(6, 4, 4) → 10
 '''
 def round_sum(a: int, b: int, c: int) -> int:
-    raise NotImplementedError("round_sum() is not yet implemented.")
+    return round10(a) + round10(b) + round10(c)
 
 def round10(num: int) -> int:
     if num % 10 >= 5:
