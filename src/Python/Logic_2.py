@@ -59,7 +59,8 @@ no_teen_sum(2, 13, 1) → 3
 no_teen_sum(2, 1, 14) → 3
 '''
 def no_teen_sum(a: int, b: int, c: int) -> int:
-    raise NotImplementedError("no_teen_sum() is not yet implemented.")
+    return fix_teen(a) + fix_teen(b) + fix_teen(c)
+
 def fix_teen(n: int) -> int:
     if n >= 13 and n <= 19 and n != 15 and n != 16:
         return 0
