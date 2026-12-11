@@ -91,7 +91,10 @@ close_far(1, 2, 3) → False
 close_far(4, 1, 3) → True
 '''
 def close_far(a: int, b: int, c: int) -> bool:
-    raise NotImplementedError("close_far() is not yet implemented.")
+    if abs(b - c) < 2:
+        return False
+    else:
+        return (abs(a - b) <= 1 and abs(a - c) >= 2) or (abs(a - c) <= 1 and abs(a - b) >= 2)
 
 ''' 
 We want make a package of goal kilos of chocolate. We have small bars (1 kilo each) and big bars (5 kilos each). Return the number of small bars to use, assuming we always use big bars before small bars. Return -1 if it can't be done.
