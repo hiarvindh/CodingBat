@@ -145,7 +145,10 @@ has23([4, 3]) → True
 has23([4, 5]) → False
 '''
 def has23(nums: list[int]) -> bool:
-    raise NotImplementedError("has23() is not implemented yet.")
+    for num in nums:
+        if num == 2 or num == 3:
+            return True
+    return False
 
 def main():
     reset_call_count()
