@@ -109,7 +109,13 @@ sum2([1, 1]) → 2
 sum2([1, 1, 1, 1]) → 2
 '''
 def sum2(nums: list[int]) -> int:
-    raise NotImplementedError("sum2() is not implemented yet.")
+    length = len(nums)
+    if length > 2:
+        length = 2
+    sum = 0
+    for i in range(0, length):
+        sum += nums[i]
+    return sum
 
 ''' 
 Given 2 int arrays, a and b, each length 3, return a new array length 2 containing their middle elements.
