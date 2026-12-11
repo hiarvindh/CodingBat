@@ -75,7 +75,16 @@ sum67([1, 2, 2, 6, 99, 99, 7]) → 5
 sum67([1, 1, 6, 7, 2]) → 4
 '''
 def sum67(nums: list[int]) -> int:
-    raise NotImplementedError("sum67() is not implemented yet.")
+    foundLonely6 = False
+    sum = 0
+    for i in range(0, len(nums)):
+        if nums[i] == 6 and not foundLonely6:
+            foundLonely6 = True
+        elif nums[i] == 7 and foundLonely6:
+            foundLonely6 = False
+        elif not foundLonely6:
+            sum += nums[i]
+    return sum
 
 ''' 
 Given an array of ints, return True if the array contains a 2 next to a 2 somewhere.
