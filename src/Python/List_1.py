@@ -85,7 +85,10 @@ reverse3([5, 11, 9]) → [9, 11, 5]
 reverse3([7, 0, 0]) → [0, 0, 7]
 '''
 def reverse3(nums: list[int]) -> list[int]:
-    raise NotImplementedError("reverse3() is not implemented yet.")
+    temp = nums[0]
+    nums[0] = nums[len(nums) - 1]
+    nums[len(nums) - 1] = temp
+    return nums
 
 ''' 
 Given an array of ints length 3, figure out which is larger, the first or last element in the array, and set all the other elements to be that value. Return the changed array.
