@@ -125,7 +125,7 @@ near_ten(17) → False
 near_ten(19) → True
 '''
 def near_ten(num: int) -> bool:
-    raise NotImplementedError("near_ten() is not implemented yet.")
+    return (num % 10 <= 2) or (num % 10 >= 8)
 
 def main():
     reset_call_count()
