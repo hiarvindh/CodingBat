@@ -41,7 +41,7 @@ src/
 
 Each language has one entry-point file that you run to see the solutions in action:
 
-- **Python:** `src/Python/main.py`
+- **Python:** `src/Python/Main.py`
 - **Java:** `src/Java/src/Main.java`
 
 The solution files only define functions and classes. The entry points call them and print the results, so start there rather than running the individual solution files.
@@ -60,7 +60,7 @@ Python 3.9 or later is required, because the solutions use `list[int]` type hint
 
 ## Running the Java solutions
 
-From the repository root:
+From the repository root, run the following set of commands:
 
 ```bash
 cd src/Java/src
