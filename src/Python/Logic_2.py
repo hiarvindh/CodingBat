@@ -13,7 +13,9 @@ make_bricks(3, 1, 9) → False
 make_bricks(3, 2, 10) → True
 '''
 def make_bricks(small: int, big: int, goal: int) -> bool:
-    raise NotImplementedError("make_bricks() is not yet implemented.")
+    big_used = min(big, goal // 5)
+    remaining = goal - 5 * big_used
+    return remaining <= small
 
 '''
 Given 3 int values, a b c, return their sum. However, if one of the values is the same as another of the values, it does not count towards the sum.
