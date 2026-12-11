@@ -1,6 +1,16 @@
 # CodingBat
 Solutions to the problems on [CodingBat.com](https://codingbat.com), written in both Python and Java.
 
+
+## Table of Contents
+- [Getting Started](#getting-started)
+- [Repository Layout](#repository-layout)
+- [Access Files](#access-files)
+- [Running Python Files](#running-the-python-solutions)
+- [Running Java Files](#running-the-java-solutions)
+- [Notes](#notes)
+
+
 ## Getting Started
 
 Clone the repository and move into it:
@@ -9,6 +19,7 @@ Clone the repository and move into it:
 git clone https://github.com/hiarvindh/CodingBat
 cd CodingBat
 ```
+
 
 ## Repository layout
 
