@@ -26,7 +26,7 @@ cd CodingBat
 ```
 src/
 ├── Python/
-│   ├── main.py          # Entry point: runs the Python examples
+│   ├── Main.py          # Entry point: runs the Python examples
 │   ├── HelperMethods.py # Shared helpers imported by the solution files
 │   ├── String_1.py      # Solutions for the String-1 category
 │   └── ...
@@ -52,7 +52,7 @@ The solution files only define functions and classes. The entry points call them
 From the repository root:
 
 ```bash
-python src/Python/main.py
+python src/Python/Main.py
 ```
 
 Python 3.9 or later is required, because the solutions use `list[int]` type hints.
